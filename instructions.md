@@ -432,9 +432,11 @@ Mathieu fait virer ses premières payes directement à **Annick SAGHATELIAN** (l
 - **2022 (début)** : Achat au black (500 €) d'une **Yamaha 125** à Emmanuel et Élodie LEROY (anciens exploitants du Domaine, qui cambrioleraient ensuite les extérieurs ; Mathieu pense qu'ils étaient manouches). Destinée aux rondes d'Egnee sur le Domaine. Engin suspecté d'être volé à l'origine, gardé caché depuis le départ brutal d'Egnee (novembre 2023).
 - **2022 (14 mars)** : Signature du commodat officiel de gardiennage avec Jean-Michel FRIEDMANN ("Egnee") comme garde forestier du Domaine Saint-Antonin, avec effet rétroactif à février 2021. Biens mis à disposition : bâtis dit « Cafoutch A » à l'entrée de la ferme (parcelle 000/0D/0086) + Chambre Rose dans l'habitation principale.
 - **2022 (24 juin)** : Retour solitaire de Mathieu aux **hauts de Gigaro** (La Croix-Valmer), lieu des vacances estivales familiales pendant une dizaine d'années de son enfance/adolescence. Il retrouve le lotissement, l'appartement (n° 2708 sur la D93) et la plage privée Héraclée (aujourd'hui rebaptisée "La Cabane Méditerranée"). Il rapporte des photos pour les montrer à sa mère Anne, en fin de vie à Paris. Anne dit n'y être jamais allée de sa vie — probablement en raison d'effacements mémoriels causés par des micro-AVCs. Mathieu en est profondément attristé.
+- **2022 (19 août)** : Premières images d'**Oscar** et **Tulipe**. Mathieu date de ce jour leur récupération auprès de Jonathan RABINO.
 - **2022 (23 août)** : Découverte d'Elvira par Ambre sur le quai de la gare de Meyrargues (≈ 6 mois), lors d'un arrêt avant un train régional pour Marseille (halte hôtelière avec AnSo et Ambre depuis Saint-Antonin). Un employé la signale comme régulière depuis quelques mois. Ambre et elle sympathisent immédiatement. Mathieu promet de revenir.
 - **2022 (25 août)** : Retour de Marseille — Elvira est toujours là. Elle court vers Ambre dès qu'elle l'appelle.
-- **2022 (26 août)** : Cat-trapping à Meyrargues avec un ami. Mathieu et l'ami se font « défoncer les mains ». C'est Ambre qui attrape Elvira sans égratignure. Ramène à Saint-Antonin. Pierrette DAVET (AEP) proteste encore. Mathieu la renvoie dans ses buts.
+- **2022 (26 août)** : Cat-trapping à Meyrargues avec un ami. Mathieu et l'ami se font « défoncer les mains ». C'est Ambre qui attrape Elvira sans égratignure. Ramène à Saint-Antonin. **Pierrette DAVET** (AEP) proteste encore. Mathieu la renvoie dans ses buts.
+- **2022 (28 août)** : Mathieu et Ambre sauvent **Bernard**, croisé cochon et sanglier, abandonné sur les terres d'**Élodie LEROY**, ancienne exploitante du haras du Domaine Saint-Antonin qui laissait ses animaux mourrir. Jonathan RABINO le lui avait donné pour être mangé. Quand Mathieu les a mis dehors, ils ont abandonné le porc.
 - **2022 (02 septembre)** : Clinique HOLLANDERS (57 rue des Moines, 75017 Paris), 18h environ : diagnostic leucose féline (FeLV). Vétérinaire confirme ≈ 6 mois. Elvira vit dès lors séparée des autres chats rue de la Faisanderie.
 - **2022** : Mathieu offre à Jean-Michel FRIEDMANN ("Egnee") un mobile OnePlus Nord (200€). N'ayant jamais eu ni compte bancaire ni RSA, Mathieu effectue toutes les démarches pour lui ouvrir un compte N26 et activer son RSA — Egnee commence à percevoir 550€ par mois grâce à lui.
 - **2023-2026** : Escalade du conflit juridique sur Saint-Antonin. Expertises contradictoires (1,4 M€ vs 900 k€), assignations bancales, erreurs factuelles, pression financière. Mathieu gère seul, avec impact sur santé (pacemaker en 2025).
@@ -488,6 +490,7 @@ Mathieu fait virer ses premières payes directement à **Annick SAGHATELIAN** (l
 - **2026 (21 novembre)** : Le jeu **Les Fioles d'Ambre** est aussi jouable sur itch.io. https://wdassos.itch.io/les-fioles-dambre
 - **2026 (26 novembre, 16 h)** : Urgence pour **Ankou** aux Vétos Parisiens. Température en dessous de 32 °C. Mise sous chauffeuse, avec un cathéter.
 - **2026 (27 novembre, 6 h)** : Décès d'**Ankou** aux Vétos Parisiens (145 rue de la Pompe, 75116). La clinique prévient Mathieu dans la matinée.
+- **2026 (27 novembre, 22 h 07)** : **Bernard** est enlevé du Domaine par **Pierrette DAVET**, présidente de l'Association Animaux en Péril (AEP Jouques). Elle passe par le chemin de la colline avec l'appui de Peggy FALANTIN pour ne pas être vue. Plainte en cours.
 
 Cette chronologie révèle un homme dont la vie est rythmée par des jalons visionnaires (WDA en 1988) et des épreuves familiales (conflit depuis 2009), alternant création et résistance.
 
@@ -4106,7 +4109,7 @@ FSS documente une biodiversité remarquable : loups, renards, chevreuils, daims,
 Le site de FSS invite à signaler la chasse illégale, à rejoindre des patrouilles bénévoles, à participer aux inventaires naturalistes, à faire un don pour du matériel de surveillance ou à proposer une aide pour la relance du centre de soins. Site : https://faunesauvagesud.org
 Site internet intégralement créé à la main par Mathieu.
 
-Relancée et sauvée par Mathieu CHARREYRE en 2024 après la dissolution du bureau précédent. En plus de la protection de la faune sauvage (surveillance, inventaires, lutte anti-braconnage), FSS encadre la gestion des animaux du Domaine (chèvres, cochon, etc.). Mascottes documentées : Oscar & Tulipe (chèvres sentinelles), Bernard le cochon-mascotte. Partenariat avec L’Écho des Terriers (fanzine d’Yves VERILHAC) depuis le 06/02/2026.
+Relancée et sauvée par Mathieu CHARREYRE en 2024 après la dissolution du bureau précédent. En plus de la protection de la faune sauvage (surveillance, inventaires, lutte anti-braconnage), FSS encadre la gestion des animaux du Domaine (chèvres, cochon, etc.). Anciennes mascottes : Oscar et Tulipe, disparues le 20/11/2026 à 9 h ; Bernard, volé le 27/11/2026 à 22 h 07. Partenariat avec L’Écho des Terriers (fanzine d’**Yves VERILHAC**) depuis le 06/02/2026.
 
 Informations légales de FSS :
 - Dénomination sociale : Sauvegarder Soigner Sensibiliser Faune Sauvage Sud
