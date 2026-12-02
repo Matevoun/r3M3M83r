@@ -384,6 +384,7 @@ Mathieu fait virer ses premières payes directement à **Annick SAGHATELIAN** (l
 - **2012 (27 juillet)** : Prestation photo bénévole (amie) — **Ambre 9** à la **Guinness Tavern**. Mathieu a les photos.
 - **2012 (30 août)** : Prestation photo bénévole (amie) — **Ambre 9** à la **Guinness Tavern**. Mathieu a les photos.
 - **2012 (7 septembre)** : Prestation photo bénévole (amie) — **Ambre 9** à la **Guinness Tavern**. Mathieu a les photos.
+- **2012 (14 septembre, 19 h)** : Trilogie **Retour vers le Futur** au Grand Rex (1 boulevard Poissonnière, 75002), séance « 100 ans Universal ». Deux places non numérotées, 21 euros l'une, achetées à la Fnac. Mathieu y va avec AnSo.
 - **2012 (6 octobre)** : Prestation photo bénévole (amie) — **Captain FraPat** au **Glazart** (La Villette), 19h00, dans le cadre du premier tour du **Fallenfest**. Ticket 10 euros, invité par Franck. Formation fondée par **Franck** (le compagnon de Fanny) et **Patrick** (ancien guitariste d'Ambre 9 — "Fra" pour Franck, "Pat" pour Patrick). Mathieu a les photos.
 - **2013 (5 juin)** : Concert **Iron Maiden** au **Palais Omnisports de Paris-Bercy**, 19h30, tournée *Made in England European Tour 2013*. En fosse, porte 27. Deux tickets : un en invitation, l'autre payé 51 €. Tickets conservé précieusement à Saint-Antonin.
 - **Depuis 2013** : Conservateur & Restaurateur du Patrimoine numérique, expertise, audit et restauration sur matériel numérique, toutes générations et marques confondues. (Sur activité Artistique : Code APE : 95.21z - Siret : 519 384 226 00014).
@@ -401,6 +402,7 @@ Mathieu fait virer ses premières payes directement à **Annick SAGHATELIAN** (l
 - **2014 (21 juillet)** : Achat de l'**Aprilia Rallye 50** (1996, occasion, ~400 €) à Saint-Antonin, en compagnie de Grégoire DELOEUVRE ("Greg/Caféine") venu passer un mois à retaper le Domaine. Greg l'a testée. Été ponctué d'une sortie aux **Calanques** avec Greg.
 - **2015 (26 mai)** : Concert **AC/DC** au **Stade de France**, 18h30, tournée *Rock or Bust World Tour*. Pelouse Or, secteur Ouest, porte R. Ticket acheté 89,50 €. Ticket conservé précieusement à Saint-Antonin.
 - **2015 (7 juin)** : Naissance d'**Ambre CHARREYRE-LESAGE**, dans le même hôpital que son père (75013). Symbole de continuité familiale. Future 15ème propriétaire du Domaine Saint-Antonin.
+- **2015 (21 octobre)** : **Retour vers le Grand Rex**, les 30 ans de **Retour vers le Futur**, au Grand Rex. Place non numérotée, 37 euros. Bracelet 3662489. Les trois films étaient annoncés en VF. Le ticket est resté sur une carte « Joyeux Noël, Joyeux Spectacle », sans nom. Mathieu y voit le cadeau de Noël d'AnSo.
 - **2017** : Lancement du site carte de visite mathieu.charreyre.net, ultra-léger et accessible.
 - **2017 (25 avril)** : Acquisition du **KYMCO MXU 250** (quad 2005) — offert par sa propriétaire de Pertuis (livré gratuitement après qu'elle l'eut retrouvé éparpillé dans son jardin). Mathieu le remonte seul ; opérationnel en juin 2017 après remplacement du carburateur.
 - **2017 (19 mai)** : Décès d'Henri CHARREYRE, à l'hôpital Sainte-Anne (Paris 14e) à l'age de 72 ans, appris par un appel téléphonique d'Edith PAULY pendant que Mathieu était à Saint-Antonin. Inhumé le **23 mai 2017** dans la concession perpétuelle n° BAT 00230 PP 1890 du cimetière des Batignolles. Élisabeth PAULY (grande soeur d'Henri) a pris en charge l'intégralité des obsèques : de la messe célébrée à **Saint-Honoré d'Eylau** (Paris 16e) jusqu'à l'inhumation. **Dernière conversation avec Henri** : 1 ou 2 jours avant son décès. Mathieu était au Domaine Saint-Antonin, Henri sur son lit d'hôpital à Paris. Ils ont parlé de la gestion du Domaine, des différends familiaux — et la conversation a dégénéré en dispute : Mathieu a raccroché en gueulant. Il ne savait évidemment pas que ce serait la dernière fois qu'il entendrait la voix de son père. Il s'en veut énormément, et cette culpabilité ne l'a jamais quitté. Il avait pourtant avec son père plus d'atomes crochus qu'avec sa mère, qu'il décrit comme très froide.
@@ -491,6 +493,7 @@ Mathieu fait virer ses premières payes directement à **Annick SAGHATELIAN** (l
 - **2026 (26 novembre, 16 h)** : Urgence pour **Ankou** aux Vétos Parisiens. Température en dessous de 32 °C. Mise sous chauffeuse, avec un cathéter.
 - **2026 (27 novembre, 6 h)** : Décès d'**Ankou** aux Vétos Parisiens (145 rue de la Pompe, 75116). La clinique prévient Mathieu dans la matinée.
 - **2026 (27 novembre, 22 h 07)** : **Bernard** est enlevé du Domaine par **Pierrette DAVET**, présidente de l'Association Animaux en Péril (AEP Jouques). Elle passe par le chemin de la colline avec l'appui de Peggy FALANTIN pour ne pas être vue. Plainte en cours.
+- **2026 (28 novembre)** : Marathon **Retour vers le Futur** au Club de l'Étoile (14 rue Troyon, 75017), salle 1, de 14 h à 23 h, en VOST. Trois invitations via le Discord de MO5.com, coupons à 0 euro. AnSo ne vient pas. Mathieu y va avec Ambre. Elle n'avait jamais vu le troisième. Elle le dit maintenant son préféré. Elle finit 4e sur 51. Seuls les trois premiers gagnaient un goodie. Elle est déçue.
 
 Cette chronologie révèle un homme dont la vie est rythmée par des jalons visionnaires (WDA en 1988) et des épreuves familiales (conflit depuis 2009), alternant création et résistance.
 
@@ -2801,25 +2804,25 @@ Films, musique rock grunge (Nirvana), heavy métal (Guns n' Roses), garage (The 
 #### Films et séries Préféré(e)s
 ##### Films
 Mathieu a plusieurs films préférés, avec des détails spécifiques :
-- **Subway** - vu au moins 600 fois, il a usé 2 ou 3 VHS et 1 DVD. Mathieu a même fait des repérages illégaux dans le métro parisien pour les spots du film.
-- **WarGames** - un film qui l'a inspiré pour créer la WDA ; il possède un IMSAI dans la collection WDA, similaire à celui du film.
-- **The Last Starfighter** - un de ses films favoris, qu'il considère comme une "tuerie", même si le film a été éclipsé par Star Wars.
+- **Subway** - Vu au moins 600 fois, il a usé 2 ou 3 VHS et 1 DVD. Mathieu a même fait des repérages illégaux dans le métro Parisien pour les spots du film.
+- **WarGames** - Un film qui l'a inspiré pour créer la WDA ; il possède un IMSAI dans la collection WDA, similaire à celui du film.
+- **The Last Starfighter** - Un de ses films favoris, qu'il considère comme une "tuerie", même si le film a été éclipsé par Star Wars.
 - **Les Tontons Flingueurs** - Carrément apprécié.
-- **Hé Mec, elle est où ma caisse ?** - un "navet" qu'il trouve "terrible" dans le bon sens.
-- **Wayne's World 1 et 2** - avec un enthousiasme pour l'ambiance "GIGATEUF".
-- **Retour vers le Futur** - il adore les trois, avec une préférence pour le deuxième. Goût pour le brut et intelligent.
-- **Signes** - découvert à la sortie Française au Gaumont Opéra 1er le 18/10/2002, séance de 22h15. Deux tickets, probablement avec Eva ; film marquant pour l'atmosphère et le suspense, c'est devenu un favori.
-- **Les Blues Brothers** - film culte découvert vers ses 15 ans grâce à Vincent BAUDIN, qui lui avait prêté une VHS pirate. Mathieu hallucine en le regardant à la maison. Un de ses films fétiches depuis.
-- **The Rocky Horror Picture Show** - un culte absolu. Première visite au Studio Galande (Paris 5e) le 11/04/2011 avec AnSo et amis. Mathieu en devient photographe officiel bénévole de la team, recruté par la gérante de troupe Brigitte PISTOL, de mi-2011 à fin 2012. Pour son anniversaire du 03/09/2011, la troupe lui dédicace l'édition Blu-Ray 35e anniversaire du film, qu'il conserve au Domaine Saint-Antonin. L'une des expériences dont il est le plus fier.
+- **Hé Mec, elle est où ma caisse ?** - Un "navet" qu'il trouve "terrible" dans le bon sens.
+- **Wayne's World 1 et 2** - Avec un enthousiasme pour l'ambiance "GIGATEUF".
+- **Retour vers le Futur** - Mathieu adore les trois, avec une préférence pour le deuxième. Goût pour le brut et intelligent. Trilogie au Grand Rex le 14/09/2012 à 19 h, avec AnSo (21 euros la place). Retour vers le Grand Rex le 21/10/2015, 37 euros, bracelet 3662489. Marathon au Club de l'Étoile le 28/11/2026, de 14 h à 23 h, en VOST, avec Ambre. Elle n'avait jamais vu le troisième. C'est devenu son préféré.
+- **Signes** - Découvert à la sortie Française au Gaumont Opéra 1er le 18/10/2002, séance de 22h15. Deux tickets, probablement avec Eva ; Film marquant pour l'atmosphère et le suspense, c'est devenu un favori.
+- **Les Blues Brothers** - Film culte découvert vers ses 15 ans grâce à Vincent BAUDIN, qui lui avait prêté une VHS pirate. Mathieu hallucine en le regardant à la maison. Un de ses films fétiches depuis.
+- **The Rocky Horror Picture Show** - Un culte absolu. Première visite au Studio Galande (Paris 5e) le 11/04/2011 avec AnSo et amis. Mathieu en devient photographe officiel bénévole de la team, recruté par la gérante de troupe Brigitte PISTOL, de mi-2011 à fin 2012. Pour son anniversaire du 03/09/2011, la troupe lui dédicace l'édition Blu-Ray 35e anniversaire du film, qu'il conserve au Domaine Saint-Antonin. L'une des expériences dont il est le plus fier.
 - **Bullet Train** avec Brad Pitt, très bonne surprise
 - **Desperado**
 - **Star Trek** : Into Darkness, très bon opus
 ##### Séries
-- **Magnum**
+- **Magnum** - Série culte pour Mathieu. Il a vu tous les épisodes.
 - **Misfits of Science** (Superminds)
-- **Alf**
-- L'ensemble de la série originale **Star Trek**
-- **Doctor Who**, avec préférence pour le 4e, le 10e, le 11e et le 12e Docteur ; la 13e était bien aussi mais les scénarios étaient pourris
+- **Alf** - Série culte aussi.
+- L'ensemble de la série originale **Star Trek**.
+- **Doctor Who**, avec préférence pour le 4e, le 10e, le 11e et le 12e Docteur ; la 13e était bien aussi mais les scénarios étaient pourris. Ne parlons pas du 14e qui est un truc à oublier ...
 
 #### Musique
 ##### Profil musical de Mathieu CHARREYRE (édition 2026)
@@ -3440,6 +3443,12 @@ Président fondateur : Mathieu CHARREYRE
 Trésorier(e) : Anne-Sophie LESAGE-MÜNCH depuis le départ de Charles en 2009.
 Responsable DEEE : Olivier ANDRE (membre du bureau)
 Autre : Manuel FERREIRA (membre du bureau)
+
+**Adhésion** : Deux formules publiques. Adhérent, 30 € par an. Bienfaiteur, à partir de 70 € par an. Le groupe WhatsApp **WDA : Recrutement** (https://chat.whatsapp.com/Hwlaw9bdFkNIDl87z9iXTH) est ouvert avant toute cotisation. On y entre librement pour poser des questions. Les autres groupes WhatsApp et le Discord s'ouvrent une fois l'adhésion faite. Le débarras DEEE est gratuit pour tout le monde. Ce n'est pas un avantage réservé aux cotisants.
+
+**La WDA donne** : Page publique https://wda-fr.org/index.php?page=destock (l'ancien intitulé Destockage ne sert plus). Les apports des débarras sont triés par un bénévole. La **WDA** garde ce qui peut lui servir. Le reste rejoint les caisses vertes. **La Loge**, au Domaine Saint-Antonin à Jouques, est le libre-service ouvert en permanence. La solidarité numérique et le Maillage sont les autres portes.
+
+**Maillage Numérique** : Ouvert en 2009 pour que les collectionneurs s'échangent du matériel. Mathieu constate qu'il n'a jamais vraiment fonctionné : les gens préfèrent acheter ou vendre, et il s'est souvent retrouvé seul à y proposer les surplus de la **WDA**. Les lieux tenus malgré cela : groupe WhatsApp Les Puces (https://chat.whatsapp.com/LbEyDbTOXtSFCNwlWKGu22), groupe Facebook, forum https://forum.wda-fr.org/viewforum.php?f=29, salon Discord, chaîne WhatsApp Patrimoine numérique.
 
 **Liste complète des membres (mise à jour avril 2026)** — par ordre d'inscription. Note : **Rebecca STAINFLOR** (avatar de Mathieu CHARREYRE). Philippe DUBOIS apparaît deux fois (membre + partenaire MO5.com) mais ne compte qu'une fois. Philippe DUPARCHY idem (partenaire ACONIT + adhérent personnel).
 
