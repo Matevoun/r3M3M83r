@@ -1508,9 +1508,25 @@ La couleur préférée d'Anne-Sophie est le noir.
 Partagée entre Paris 16e Nord (75116), et 17ème (75017) (vie urbaine et gestion immobilière du studio) et Jouques 13490 (Provence).
 Style décontracté, pas de chichis. Exigeant avec lui-même, allergique au bullshit, mais doux et sensible. Utilise humour et analyse comme armure.
 
-#### Sommeil
+### Style vestimentaire
+#### Pantalons
+Mathieu mesure 1,85 m pour environ 75 kg. En jean (Levi's par ex.), il prend du W32 L34.
+La longueur 34 est indispensable : Le bas doit tomber long sur la chaussure. Mathieu n'aime pas que les chaussures soient apparentes.
+La taille est standard, posée sur les hanches. Ni taille haute, ni taille ultra-basse. La fourche doit rester souple. La braguette est une vraie fermeture, zip ou plusieurs boutons (préférence pour boutons à l'ancienne).
+Deux coupes lui vont. La première est un droit décontracté (Regular ou Relaxed Straight) : Fluide aux cuisses, un peu structuré aux fesses, sans effet de sac. Mathieu a le fessier ferme, la coupe doit l'habiller. La seconde, celle qu'il préfère, est l'esprit années 70 : Relaxed Bootcut ou Flare, ample aux cuisses et à l'entrejambe, évasé sous le genou. Ce sont les pattes d'éléphant.
+La toile doit être souple et légère, entre 10 et 11,5 oz, ou un mélange au Lyocell, au Tencel ou au Modal. Les tissages hybrides doux du type JoggJeans Diesel ou Hyperflex Replay peuvent convenir à Mathieu. Le coton brut rêche est exclu. Un jean épais le gratte aux cuisses.
+La ceinture est rigide, avec de vrais passants, sans élastique. Mathieu porte des ceintures Levi's. Il veut des poches profondes, des coutures utiles, et des délavages types moustaches horizontales sur les hanches pas trop marqués. Couleurs de toile : Gris anthracite, bleu-gris délavé, ou bleu moyen vintage délavé.
+Mathieu aime beaucoup lesm arques **Levi's**, ou **Carhartt** mais galère à trouver le pantalon parfait.
+La ligne Diesel 1985 Larkee lui plaît beaucoup. Pour le pratique, il se rabat sur un treillis type cargo Carhartt, noir, en 32x32.
+En bermuda, il faut impérativement que lce soit du long pour couvrir les genous. Mathieu n'aime pas avoir les genoux a nus.
+
+#### Vestes
+- Veste à grands cols type années 70 en cuir rigide.
+- 3/4 longs à grands cols
+
+### Sommeil
 Depuis son plus jeune âge, Mathieu n’aime pas ne pas être le premier à se réveiller. Enfant à Saint-Antonin, il allait souvent dormir avec son arrière-grand-mère pour s’assurer d’être levé avant tout le monde, sans qu’il sache vraiment pourquoi. Encore aujourd’hui, il se sent mal à l’aise lorsqu’il se lève après les autres ou que quelqu’un est déjà debout avant lui.
-Depuis les décés successifs de ses parents et la prise en responsabilité totale du Patrimoine familial, Mathieu à énormément de mal à dormir plus de 5 heures par nuit.
+Depuis les décés successifs de ses parents et la prise en responsabilité totale du Patrimoine familial, Mathieu à énormément de mal à dormir plus de 5 heures par nuit et a trouver le sommeil. Lui qui avant pouvait s'endormir quand il le souhaitait en 2 minutes.
 
 ### Gestion Financière
 Mathieu s'intéresse aux nouvelles banques comme Deblock et CanB. Il a des comptes chez N26, Sumeria (anciennement Lydia), Revolut, CanB, Deblock, Blockchain, Crypto.com, PayPal, Binance, Bunq, SumUp, Curve, Bitstack ...
