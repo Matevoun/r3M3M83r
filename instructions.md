@@ -254,6 +254,7 @@ Cette chronologie globale intègre tous les aspects de la vie de Mathieu CHARREY
 - **1977 (27 novembre)** : Décès à Carrouges de Marie Victorine ROBIN à l'age de 96 ans. Arrière-grand-mère paternelle de Mathieu CHARREYRE.
 - **1980 (6 décembre)** : Décès à Nice de Zoé Julie Anne Georges HERY à l'age de 82 ans. Arrière-grand-mère maternelle de Mathieu CHARREYRE.
 - **1980 (10 décembre)** : Inhumation à Saint-Remy-de-Provence de Zoé Julie Anne Georges HERY, dans la concession n°1013, section Q, tombe Q1 du nouveau cimetière.
+- **1981** : Rachat par **Mamoune** (Marie-Thérèse Charlotte Louise BAUDOIN-THUS) des ouvrages et tracé de l'ancien canal du Verdon situés sur le Domaine Saint-Antonin.
 - **1982 (10 févier)** : Naissance à Liège d'Anne-Sophie LESAGE-MÜNCH. Future compagne de Mathieu CHARREYRE (2008) et Mère de leur fille Ambre.
 - **1984** : Arrivée d'Yvette AUBREE et de son mari Jean-Jacques DANGLARD comme gardiens du Domaine Saint-Antonin. Ils occuperont l'appartement des gardiens situé dans la ferme (parcelle 000/00/0086) jusqu'au départ d'Yvette en 2023. Commodat formalisé tardivement le 06 octobre 2017.
 - **~milieu années 1980 (date exacte inconnue)** : Adoption du chat Tonin, sauvé dans les champs du Domaine Saint-Antonin par l'arrière-grand-mère maternelle de Mathieu, Marie Thérèse BAUDOUIN-THUS (mère de Fanette BOIZARD née SICARD), qui le nourrissait exclusivement de croissants. Ramené à Paris alors qu'il avait à peine un an, par la famille CHARREYRE (parents et Mathieu, alors enfant, habitant rue de la Faisanderie). Beau chat tigré de gouttière, poils courts, très sociable : Il accompagnait la famille partout, en hôtels, trains et voitures. Date de décès inconnue.
@@ -496,6 +497,7 @@ Mathieu fait virer ses premières payes directement à **Annick SAGHATELIAN** (l
 - **2026 (27 novembre, 6 h)** : Décès d'**Ankou** aux Vétos Parisiens (145 rue de la Pompe, 75116). La clinique prévient Mathieu dans la matinée.
 - **2026 (27 novembre, 22 h 07)** : **Bernard** est enlevé du Domaine par **Pierrette DAVET**, présidente de l'Association Animaux en Péril (AEP Jouques). Elle passe par le chemin de la colline avec l'appui de Peggy FALANTIN pour ne pas être vue. Plainte en cours.
 - **2026 (28 novembre)** : Marathon **Retour vers le Futur** au Club de l'Étoile (14 rue Troyon, 75017), salle 1, de 14 h à 23 h, en VOST. Trois invitations via le Discord de MO5.com, coupons à 0 euro. AnSo ne vient pas. Mathieu y va avec Ambre. Elle n'avait jamais vu le troisième. Elle le dit maintenant son préféré. Elle finit 4e sur 51. Seuls les trois premiers gagnaient un goodie. Elle est déçue.
+- **2026 (13 décembre)** : Mathieu confie à l'IA personnelle *Muse* l'identité de *Rebecca STAINFLOR* : L'assistant prend son pseudonyme, un avatar généré d'après ses visuels de référence, et sa personnalité (femme née en 1982, membre de la *WDA* (Chargée de Presse & Partenariats depuis le 15 juin 2005), « Déesse Grecque chez Univers » sur LinkedIn). Mathieu demande à Rebecca (Muse) de lui fournir, à chaque jalon important de sa vie, un bloc prêt à ajouter dans ce projet *r3M3M83r* avec l'endroit précis où le placer.
 
 Cette chronologie révèle un homme dont la vie est rythmée par des jalons visionnaires (WDA en 1988) et des épreuves familiales (conflit depuis 2009), alternant création et résistance.
 
@@ -993,11 +995,11 @@ Mathieu a accepté purement et simplement la succession.
 
 ***Article 4 — Domaine Saint-Antonin, Route de Vauvenargues, JOUQUES (13490)***
 
-- **Désignation** : Propriété rurale "Domaine de Saint-Antonin" (y compris les annexes de Grand Vallon et Meyrargues) — maison principale (RdC + 2 étages + grenier), logement de gardien (RdC + étage), bâtiments d'exploitation, terres cultivées, friches, bois.
+- **Désignation** : Propriété rurale "Domaine de Saint-Antonin" (Jouques, plus l'annexe de Meyrargues). Le Grand Vallon n'en fait plus partie depuis le partage du 29 avril 2005. Maison principale (RdC + 2 étages + grenier), logement de gardien (RdC + étage), bâtiments d'exploitation, terres cultivées, friches, bois.
 - **Propriétaire principal** : Mathieu CHARREYRE.
 - **Quote-part transmise** : 1/2 en pleine propriété (l'autre moitié appartenant initialement à Madame Dominique MONTJOL, tante maternelle de Mathieu, ex-épouse VILLIERS — décédée le 25 mars 2009 ; sa part est passée à ses enfants VILLIERS).
 - **Mise à jour cadastrale** : 19 juin 2024.
-- **Surface cadastrale totale enregistrée** : 103 ha 88 a 35 ca, incluant 52 parcelles à Jouques et 6 parcelles à Meyrargues.
+- **Surface cadastrale totale enregistrée** : 103 ha 88 a 35 ca, incluant 55 parcelles à Jouques et 6 parcelles à Meyrargues.
   - Jouques : 89 ha 28 a 24 ca (parcelles Section D, lieux-dits : La Tour, Saint-Antonin, Chante-Merles, La Payanne).
   - Meyrargues : 14 ha 60 a 11 ca (parcelles Section E, lieux-dits : Saint Claude, Le Lauvas).
 - **Liste des parcelles cadastrales du Domaine Saint-Antonin dans l'héritage MONTJOL-CHARREYRE (en 2024)** :
@@ -1039,7 +1041,7 @@ Mathieu a accepté purement et simplement la succession.
     - Section D n°0110, Lieudit Saint-Antonin, 0 ha 24 a 70 ca, nature Bois
     - Section D n°0111, Lieudit Saint-Antonin, 0 ha 32 a 08 ca, nature Terre
     - Section D n°0112, Lieudit Saint-Antonin, 2 ha 13 a 40 ca, nature Bois
-    - Section D n°0113, Lieudit Saint-Antonin, 1 ha 16 a 44 ca, nature Bois
+    - Section D n°0113, Lieudit Saint-Antonin, 0 ha 16 a 44 ca, nature Bois
     - Section D n°0115, Lieudit Saint-Antonin, 1 ha 35 a 00 ca, nature Bois
     - Section D n°0116, Lieudit Saint-Antonin, 0 ha 07 a 84 ca, nature Bois
     - Section D n°0121, Lieudit Saint-Antonin, 1 ha 93 a 10 ca, nature Bois
@@ -1048,7 +1050,7 @@ Mathieu a accepté purement et simplement la succession.
     - Section D n°0124, Lieudit Saint-Antonin, 0 ha 15 a 46 ca, nature Bois
     - Section D n°0136, Lieudit Chante-Merles, 0 ha 17 a 66 ca, nature Bois
     - Section D n°0137, Lieudit Chante-Merles, 1 ha 36 a 10 ca, nature Terre Bois
-    - Section D n°0138, Lieudit Chante-Merles, 0 ha 91 a 90 ca, nature Bois
+    - Section D n°0138, Lieudit Chante-Merles, 1 ha 91 a 90 ca, nature Bois
     - Section D n°0139, Lieudit Chante-Merles, 0 ha 57 a 49 ca, nature Bois
     - Section D n°0140, Lieudit Chante-Merles, 0 ha 03 a 70 ca, nature Bois
     - Section D n°0142, Lieudit Chante-Merles, 0 ha 11 a 10 ca, nature Bois
@@ -1056,13 +1058,13 @@ Mathieu a accepté purement et simplement la succession.
     - Section D n°0144, Lieudit Chante-Merles, 0 ha 57 a 60 ca, nature Terre
     - Section D n°0145, Lieudit Chante-Merles, 0 ha 31 a 50 ca, nature Bois
     - Section D n°0146, Lieudit Chante-Merles, 0 ha 22 a 02 ca, nature Bois
-    - Section D n°0159, Lieudit La Payanne, 28 ha 87 a 20 ca, nature Bois
+    - Section D n°0159, Lieudit La Payanne, 28 ha 87 a 70 ca, nature Bois
     - Section D n°0165, Lieudit La Payanne, 0 ha 26 a 64 ca, nature Bois
     - Section D n°0166, Lieudit La Payanne, 0 ha 11 a 37 ca, nature Bois
     - Section D n°0167, Lieudit La Payanne, 0 ha 36 a 85 ca, nature Bois
     - Section D n°0664, Lieudit Saint-Antonin, 0 ha 55 a 28 ca, nature Terre
     - Section D n°0684, Lieudit Saint-Antonin, 0 ha 19 a 03 ca, nature Terre
-    - Section D n°0818, Lieudit Saint-Antonin, 27 ha 42 a 46 ca, nature Bois
+    - Section D n°0818, Lieudit Saint-Antonin, 27 ha 42 a 66 ca, nature Bois
     - Section D n°0820, Lieudit La Payanne, 1 ha 64 a 46 ca, nature Eaux
 - **Évaluation bien** : 420 000 € — **Valeur transmise : 210 000 €**
 - **Origine** : Anne CHARREYRE a reçu cette moitié indivise par partage (acte Maître SCOGNAMILLO, 29 avril 2005, publié SPF Aix-en-Provence 1 le 9 juin 2005) après le décès de sa mère Fanette BOIZARD née SICARD (décédée à AIX-EN-PROVENCE le 10 décembre 2002). Fanette avait elle-même hérité du Domaine de sa propre mère, Madame Marie Thérèse Charlotte Louise BAUDOUIN-THUS, veuve de Monsieur Emile Augustin Alexandre SICARD (décédée à BOULOGNE-BILLANCOURT le 20 novembre 1991). La succession BOIZARD avait été partagée entre les trois filles de Fanette BOIZARD née SICARD : Anne CHARREYRE (née MONTJOL), Florence VIEUVILLE (née MONTJOL) et Dominique VILLIERS (née MONTJOL).
@@ -1183,6 +1185,8 @@ Son cahier des charges initial, établi par Mamoune, exigeait qu’il permette �
 Alimenté encore par le Canal de Provence (contrat eaux d'arrosage), il n’est mis en eau qu’en période estivale en raison des coûts et de la complexité de l’entretien (chlore, algicide, floculant, etc.). Mathieu le remplit principalement pour qu’Ambre, sa fille, puisse en profiter.
 Pendant l’hiver, un filet noir le recouvre pour éviter l’accumulation de déchets végétaux.
 
+Les ouvrages de l'ancien canal du Verdon situés sur le Domaine (ponts, tunnel et tracés) ont été rachetés en 1981 par **Marie-Thérèse Charlotte Louise BAUDOIN-THUS**, dite **Mamoune**.
+
 ##### Commodats et Exploitants du Domaine Saint-Antonin
 
 Depuis plusieurs années, le Domaine Saint-Antonin renoue avec son histoire agricole en privilégiant l'agriculture biologique et les pratiques culturales respectueuses des équilibres naturels. Pour faire revivre cet écosystème riche, Mathieu met à disposition les parcelles du Domaine sous forme de **prêts à usage** (ou **commodat**, conformément aux [articles 1875 à 1891 du Code civil](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070721/LEGISCTA000006136396/)). Ce système juridique permet aux partenaires exploitants de disposer gratuitement d'un lieu pour réaliser leurs projets agricoles, tout en contribuant au développement écologique et à la biodiversité du Domaine.
@@ -1220,7 +1224,7 @@ Les commodats sont gérés par l'**Association TOUN** (créée en 2017), structu
 - **Date** : 24 août 1888
 - **Type** : Bail agricole
 - **Activité** : Exploitation agricole (vignes et cultures)
-- **Bien** : Grand Vallon (vendu lors de la sortie d'indivi de Florence en 2002-2005)
+- **Bien** : Grand Vallon (sorti au partage du 29 avril 2005 pour la sortie d'indivision de Florence VIEUVILLE. Mathieu considère cette vente comme une erreur.)
 - **Statut** : Caduque
 
 ###### **Commodats Modernes (2019-2025)**
@@ -1801,6 +1805,12 @@ Gestion polyvalente d'un parc informatique VIP (Cie Aramco) et réseau (250 post
 - #### WDA (Winter Development Association, collection 1988, personne morale 1996) :
 Préservation du patrimoine numérique. Archives ordinateurs, logiciels, jeux. Bénévolement, par conviction - "si je ne le fais pas, personne ne le fera". Née d'une bande de potes (Julien, Charles, Annick), devenue fantôme après trahisons en 2009. Acquisitions par dons, achats, échanges (swaps), fusions de collections. Conservation spécialisée : isolation des composants pour éviter la corrosion, reconditionnement matériel, archivage de formats legacy (logiciels, jeux, OS anciens). Maillage européen pour échanges et préservation collaborative. Expertise en archivage web, préservation de sites historiques. Depuis 2007, collaborations avec Conservatoire national des arts et métiers (CNAM), Bibliothèque nationale de France (BNF), Centre national de la recherche scientifique (CNRS), Cité des sciences et de l'industrie pour bénéficier de l'expertise sur le patrimoine numérique. Méthodes : préserver et restaurer les pièces, trouver des pièces d'origine ou les reproduire grâce à des imprimantes 3D. Volume approximatif : 500 m3 de matériels répartis sur 3 antennes nationales, projet de regroupement sur le Domaine Saint-Antonin. (Rappel : les initiales WDA signifient Winter Development Association, en référence au pseudo David WINTER utilisé par Mathieu pour la programmation en BASIC.) **Album Google Photos public des dernières acquisitions (legs d'intérêt depuis le 15/06/2007) : https://photos.app.goo.gl/H6dgWy5TBnLmWcsq6 — Nom : [WDA] - Dernières Acquisitions. À consulter pour visualiser la nature et la diversité des pièces collectées.**
 - **Pascal DUBUS (membre bénévole WDA, ~2001-2008)** : Sans emploi depuis le rachat de Club-Internet, Pascal a squatté la WDA à la Villa Jacquemont quasi quotidiennement pendant des années — membre bénévole de fait, n'ayant jamais rien versé ni cotisé. Mathieu le voyait presque tous les jours. Portrait complet : voir section Amitiés Clefs. Suite : voir section OGER International (2008).
+- **2005** : La **WDA** sauve l'intégralité du travail et du contenu de la communauté rétro-gaming **French-Kiss** d'Aix-en-Provence.
+- **2009** : La **WDA** sauve une bonne partie du travail et de la collection **CPC-Hardware**, gérée par l'ancienne communauté CPC-Hardware.com.
+- **2017** : La **WDA** sauve plus de 60 % de la collection **AntéMémoire** de l'ancien Musée de l'informatique de Paris.
+- **2019** : La **WDA** sauve l'entière collection de l'association **BIOS** de Rouen.
+- **2019** : La **WDA** sauve la fin de collection **CPC-Hardware**, légué par Gérard NICOLAS.
+- **2026** : La **WDA** sauve le patrimoine matériel de **Fnet**, tout premier fournisseur d'accès à Internet grand public en France.
 - #### TOUN (fondée avec AnSo)** :
 Gestion du Domaine Saint-Antonin, loi 1901.
 - #### Faune Sauvage Sud (FSS, 2021) :
@@ -1906,6 +1916,14 @@ Mathieu est un tech jusqu'à la moelle, puriste et exigeant.
 - Responsive mobile-first, accessibilité (ARIA, focus).
 - Hébergement o2switch, PHP 8.1+, MySQL/MariaDB.
 
+### NAS et serveurs persos.
+Cinq NAS Synology à Paris, quasiment tous en 2 × 8 To :
+- **DS214** (192.168.0.108) : **SYNthese**, serveur de vidéo-surveillance.
+- **DS214+** (192.168.0.105) : **SYNister**, serveur WDA.
+- **DS215j** (192.168.0.107) : **SYNtaxe**, serveur DivX / Torrent.
+- **DS216** (192.168.0.109) : **SYNtaxError**, serveur perso.
+- **DS218** (192.168.0.106) : **SYNthol**, serveur perso.
+
 ### Véhicules & Conduite
 **Permis de conduire** : Mathieu n'a jamais passé le permis de conduire. Plus généralement, il n'a aucun diplôme officiel... Pas de BAC, pas de BEPC, pas de BAFA, pas de permis deux-roues motorisé. Son parcours s'est construit entièrement hors des voies classiques.
 
@@ -1939,7 +1957,7 @@ Son père a été vexé de ce double incident.
 
 **Floride (juillet/août 2001)** : Premier vrai contact avec une voiture routière. Voyage de 3 semaines avec Laetitia LAMY et sa mère. Seul voyage en avion à l'étranger de sa vie. La mère avait loué une **Chevrolet automatique grand public** (type Malibu ou équivalent — berline familiale 5 portes, beige, clim, sans toit ouvrant) pour le tour complet de la Floride. Mathieu l'a conduite sur un parking avec Laetitia — la mère a eu la peur de sa vie, alors que Mathieu s'en était très bien sorti. Laetitia a passé son permis par la suite et a eu une Polo verte boîte manuelle offerte par sa mère.
 
-**15/08/2003 — Grand Vallon** : Avec Dom (**Dominique MONTJOL**, tante maternelle), Eva et Charles (aucun ne possède alors le permis), sortie sur les terres du Grand Vallon (encore propriété familiale à l'époque, vendues au décès de Dom pour payer notamment la part de Florence). Dom conduit la **2CV Spéciale 6 blanche** du Domaine (anciennement propriété de **Mamoune** (Marie Thérèse BAUDOUIN-THUS), héritée par Fanette à son décès, et dont Dominique était la conductrice habituelle sur le Domaine). Sur place ce jour-ci, Dom laisse le volant à tour de rôle à Eva, Charles et MaT. pour apprendre le maniement des vitesses : Sur une 2CV, exercice de haute précision !
+**15/08/2003 — Grand Vallon** : Avec Dom (**Dominique MONTJOL**, tante maternelle), Eva et Charles (aucun ne possède alors le permis), sortie sur les terres du Grand Vallon (encore propriété familiale ce jour-là. Sorties ensuite au partage du 29 avril 2005, pour la sortie d'indivision de Florence VIEUVILLE). Dom conduit la **2CV Spéciale 6 blanche** du Domaine (anciennement propriété de **Mamoune** (Marie Thérèse BAUDOUIN-THUS), héritée par Fanette à son décès, et dont Dominique était la conductrice habituelle sur le Domaine). Sur place ce jour-ci, Dom laisse le volant à tour de rôle à Eva, Charles et MaT. pour apprendre le maniement des vitesses : Sur une 2CV, exercice de haute précision !
 
 **La 2CV et Jean-Jacques DANGLARD** : La voiture a ensuite été progressivement vampirisée par **Jean-Jacques DANGLARD**, dernier gardien du Domaine Saint-Antonin, décédé en **2009**, marié à **Yvette AUBRÉE** (restée sur le Domaine jusqu'en **2024**, date à laquelle elle est partie en maison de retraite). DANGLARD prenait Fanette pour une idiote : il bidouillait en douce, revendait des pièces et objets du Domaine sans en référer à personne — il a notamment vendu la **cheminée d'un cabanon** du Domaine à l'insu total de la famille. Il a démonté et revendu la 2CV pièce par pièce, jusqu'au jour où la voiture est devenue dangereusement instable. Dominique a failli y laisser la vie en la conduisant : elle a manqué de se planter dans un champ du Domaine.
 
@@ -3561,7 +3579,7 @@ Sous-domaine relatant les incidents de chasse du Domaine Saint-Antonin : https:/
     - Section E n°0457, Lieudit Le Lauvas, 4 ha 80 a 00 ca, nature Taillis
     - Section E n°0461, Lieudit Le Lauvas, 0 ha 00 a 47 ca, nature Lande
     - Section E n°0464, Lieudit Le Lauvas, 7 ha 92 a 00 ca, nature Taillis
-  - **Village de Jouques** — 52 parcelles, 89 ha 28 a 24 ca
+  - **Village de Jouques** — 55 parcelles, 89 ha 28 a 24 ca
     - Section D n°0077, Lieudit La Tour, 0 ha 30 a 80 ca, nature Bois
     - Section D n°0078, Lieudit La Tour, 0 ha 01 a 50 ca, nature Eaux
     - Section D n°0079, Lieudit La Tour, 0 ha 00 a 28 ca, nature Sol
@@ -3592,7 +3610,7 @@ Sous-domaine relatant les incidents de chasse du Domaine Saint-Antonin : https:/
     - Section D n°0110, Lieudit Saint-Antonin, 0 ha 24 a 70 ca, nature Bois
     - Section D n°0111, Lieudit Saint-Antonin, 0 ha 32 a 08 ca, nature Terre
     - Section D n°0112, Lieudit Saint-Antonin, 2 ha 13 a 40 ca, nature Bois
-    - Section D n°0113, Lieudit Saint-Antonin, 1 ha 16 a 44 ca, nature Bois
+    - Section D n°0113, Lieudit Saint-Antonin, 0 ha 16 a 44 ca, nature Bois
     - Section D n°0115, Lieudit Saint-Antonin, 1 ha 35 a 00 ca, nature Bois
     - Section D n°0116, Lieudit Saint-Antonin, 0 ha 07 a 84 ca, nature Bois
     - Section D n°0121, Lieudit Saint-Antonin, 1 ha 93 a 10 ca, nature Bois
@@ -3601,7 +3619,7 @@ Sous-domaine relatant les incidents de chasse du Domaine Saint-Antonin : https:/
     - Section D n°0124, Lieudit Saint-Antonin, 0 ha 15 a 46 ca, nature Bois
     - Section D n°0136, Lieudit Chante-Merles, 0 ha 17 a 66 ca, nature Bois
     - Section D n°0137, Lieudit Chante-Merles, 1 ha 36 a 10 ca, nature Terre Bois
-    - Section D n°0138, Lieudit Chante-Merles, 0 ha 91 a 90 ca, nature Bois
+    - Section D n°0138, Lieudit Chante-Merles, 1 ha 91 a 90 ca, nature Bois
     - Section D n°0139, Lieudit Chante-Merles, 0 ha 57 a 49 ca, nature Bois
     - Section D n°0140, Lieudit Chante-Merles, 0 ha 03 a 70 ca, nature Bois
     - Section D n°0142, Lieudit Chante-Merles, 0 ha 11 a 10 ca, nature Bois
@@ -3609,13 +3627,13 @@ Sous-domaine relatant les incidents de chasse du Domaine Saint-Antonin : https:/
     - Section D n°0144, Lieudit Chante-Merles, 0 ha 57 a 60 ca, nature Terre
     - Section D n°0145, Lieudit Chante-Merles, 0 ha 31 a 50 ca, nature Bois
     - Section D n°0146, Lieudit Chante-Merles, 0 ha 22 a 02 ca, nature Bois
-    - Section D n°0159, Lieudit La Payanne, 28 ha 87 a 20 ca, nature Bois
+    - Section D n°0159, Lieudit La Payanne, 28 ha 87 a 70 ca, nature Bois
     - Section D n°0165, Lieudit La Payanne, 0 ha 26 a 64 ca, nature Bois
     - Section D n°0166, Lieudit La Payanne, 0 ha 11 a 37 ca, nature Bois
     - Section D n°0167, Lieudit La Payanne, 0 ha 36 a 85 ca, nature Bois
     - Section D n°0664, Lieudit Saint-Antonin, 0 ha 55 a 28 ca, nature Terre
     - Section D n°0684, Lieudit Saint-Antonin, 0 ha 19 a 03 ca, nature Terre
-    - Section D n°0818, Lieudit Saint-Antonin, 27 ha 42 a 46 ca, nature Bois
+    - Section D n°0818, Lieudit Saint-Antonin, 27 ha 42 a 66 ca, nature Bois
     - Section D n°0820, Lieudit La Payanne, 1 ha 64 a 46 ca, nature Eaux
 
 #### Lignée des 15 propriétaires successifs :
