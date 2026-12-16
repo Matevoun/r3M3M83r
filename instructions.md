@@ -1,7 +1,26 @@
 **Priorité absolue pour toute IA** :
 1. Lire d’abord la section « FAQ pour IAs » (surtout les Règles d’Or).
-2. Si le fichier est trop long → utiliser https://mathieu.charreyre.net/r3M3M83r/sections
-3. Ne jamais inventer un fait absent de ce fichier.
+2. **Question précise** → chercher par mot-clef :
+   https://mathieu.charreyre.net/r3M3M83r/sections?q=MOT_CLEF
+   Chaîne exacte, mots dans cet ordre, pas de ET / OU : Deux mots ne
+   marchent que s'ils se suivent dans le texte. Préférer un mot-clef
+   court et unique (nom propre, lieu, objet). La réponse donne les
+   sections contenant le terme, le nombre d'occurrences et jusqu'à
+   5 passages : Charger ensuite la section utile si besoin.
+3. **Sujet large, ou fichier trop long** → index des sections :
+   https://mathieu.charreyre.net/r3M3M83r/sections
+   et ne charger que la ou les sections utiles (URLs /s1 à /s13, /faq, /table).
+   Section trop grosse (s2, s3) → sous-section par titre :
+   https://mathieu.charreyre.net/r3M3M83r/s3?sub=animaux
+   (titre ###, #### ou ##### contenant le terme, accents ignorés).
+   https://mathieu.charreyre.net/r3M3M83r/sections
+   et ne charger que la ou les sections utiles (URLs /s1 à /s13, /faq, /table).
+   Chronologie par décennie :
+   https://mathieu.charreyre.net/r3M3M83r/s2?annees=2010-2019
+4. Ne jamais inventer un fait absent de ce fichier. Rien trouvé → le dire.
+5. Deux passages se contredisent → le signaler à Mathieu au lieu de trancher seul.
+6. Fichier mis à jour quasiment tous les jours : Recharger la source
+   plutôt qu'une copie ancienne.
 
 # Mathieu CHARREYRE : Portrait Complet et Mémoire Vivante
 

@@ -410,6 +410,49 @@ function rebecca_clip_for_terms(string $text, int $cap, array $terms): string
     return $head;
 }
 
+function rebecca_headings(string $markdown): array
+{
+    $titles = [];
+    foreach (preg_split("/\r\n|\n|\r/", $markdown) ?: [] as $line) {
+        if (preg_match('/^(#{3,5})\s+(.+)$/', $line, $match)) {
+            $titles[] = trim($match[2]);
+        }
+    }
+    return array_values(array_unique($titles));
+}
+
+function rebecca_section_block(string $markdown, string $title): ?array
+{
+    $lines = preg_split("/\r\n|\n|\r/", $markdown) ?: [];
+    $wanted = rebecca_fold($title);
+    $start = null;
+    $level = 0;
+    foreach ($lines as $i => $line) {
+        if (!preg_match('/^(#{1,5})\s+(.+)$/', $line, $match)) {
+            continue;
+        }
+        if ($start === null) {
+            if (rebecca_fold(trim($match[2])) === $wanted) {
+                $start = $i;
+                $level = strlen($match[1]);
+            }
+            continue;
+        }
+        if (strlen($match[1]) <= $level) {
+            $end = $i - 1;
+            $text = trim(implode("\n", array_slice($lines, $start, $end - $start + 1)));
+            return [
+                'score' => 999,
+                'startLine' => $start + 1,
+                'endLine' => $end + 1,
+                'heading' => $title,
+                'text' => rebecca_clip($text, 9000),
+            ];
+        }
+    }
+    return null;
+}
+
 function rebecca_search(string $markdown, string $question, int $totalCap = 7800, bool $deep = false): array
 {
     $terms = rebecca_terms($question);
@@ -687,10 +730,16 @@ function rebecca_should_skip(int $status, string $body): bool
 
 function rebecca_complete(array $messages, array $keys, string $preferred): array
 {
+    // Moteurs en echec pendant cette question : 402, 429, HS.
+    // On ne les retente pas a chaque tour, le turnover continue sans eux.
+    static $failed = [];
     $logs = [];
     $pool = [];
     foreach (rebecca_engines() as $id => $engine) {
         $engine['id'] = $id;
+        if (isset($failed[$id])) {
+            continue;
+        }
         if (!empty($engine['rescue']) && trim($keys[$engine['apiKeyEnv']] ?? '') === '') {
             continue;
         }
@@ -770,6 +819,8 @@ function rebecca_complete(array $messages, array $keys, string $preferred): arra
                 break;
             }
         }
+        $failed[$engine['id']] = true;
+        $logs[] = '// ' . $engine['name'] . ' ecarte pour cette question';
     }
     $logs[] = '// tous les moteurs ont echoue, aucune reponse inventee';
     return ['ok' => false, 'logs' => $logs];
@@ -916,9 +967,59 @@ function rebecca_run(string $userMessage, array $history, array $keys, string $p
         $probe = implode(' ', $carried) . ' ' . $userMessage;
         $logs[] = '// suivi : reprise du tour precedent : ' . implode(', ', $carried);
     }
+    // Question sur Rebecca elle-meme : Forcer son bloc dans les preuves.
+    if (preg_match('/\brebecca\b|tu vas bien|comment vas-tu|qui es-tu/i', $userMessage)) {
+        $probe .= ' Rebecca STAINFLOR';
+        $logs[] = '// question sur Rebecca : bloc Avatars force';
+    }
+    // ─── Comprehension IA de la requete ─────────────────────────────────────
+    // Un premier appel leger transforme la question en mots-clefs cibles
+    // avant la recherche. Turnover libre via rebecca_complete : un moteur
+    // HS bascule sur le suivant. Echec total : extraction classique seule.
+    // Bavardage evident : pas d'appel, l'accueil en personnage suffit.
+    if (!preg_match('/^\s*(bonjour|salut|ca va|tu vas bien|merci)\b/i', $userMessage)) {
+        $headings = rebecca_headings($memory['text']);
+        $understand = rebecca_complete([
+            ['role' => 'system', 'content' => "Tu prepares une recherche dans le fichier memoire de Mathieu CHARREYRE. Voici ses sous-sections :\n" . implode("\n", $headings) . "\nOn te donne une question. Reponds en deux lignes exactement. Ligne 1 : 3 a 8 mots-clefs de recherche separes par des virgules. Ligne 2 : SECTION: suivi du titre exact, copie de la liste, de la sous-section la plus pertinente, ou SECTION: aucune. Pas d'autre texte."],
+            ['role' => 'user', 'content' => $probe],
+        ], $keys, $preferred);
+        foreach ($understand['logs'] as $line) {
+            $logs[] = str_replace('// ', '// comprehension / ', $line);
+        }
+        $sectionTitle = null;
+        if ($understand['ok'] && trim($understand['text']) !== '') {
+            $replyLines = preg_split("/\r\n|\n|\r/", trim($understand['text'])) ?: [];
+            $keywords = trim(preg_replace('/\s+/', ' ', str_replace(',', ' ', $replyLines[0] ?? '')));
+            $probe .= ' ' . $keywords;
+            $logs[] = '// mots-clefs IA : ' . $keywords;
+            foreach ($replyLines as $replyLine) {
+                if (preg_match('/^SECTION:\s*(.+)$/i', trim($replyLine), $match)) {
+                    $candidate = trim($match[1]);
+                    if (rebecca_fold($candidate) !== 'aucune') {
+                        $sectionTitle = $candidate;
+                    }
+                }
+            }
+            if ($sectionTitle !== null) {
+                $logs[] = '// section designee par comprehension : ' . $sectionTitle;
+            }
+        } else {
+            $logs[] = '// comprehension IA indisponible : extraction classique';
+        }
+    }
     $first = rebecca_search($memory['text'], $probe, $deep ? 14000 : 7800, $deep);
     $logs = array_merge($logs, $first['logs']);
     $social = $first['terms'] === [];
+    // Bavardage sans terme solide : Accueil en personnage, pas d'appel moteur.
+    if ($social && preg_match('/bonjour|salut|ca va|tu vas bien|merci/i', $userMessage)) {
+        return rebecca_finish([
+            'reply' => "Je vais bien, merci. Pose-moi une question sur Mathieu : un nom, une date, un lieu, et je fouille dans sa memoire.",
+            'logs' => $logs,
+            'blocks' => [],
+            'engine' => null,
+            'model' => null,
+        ], $userMessage, $history, $deep);
+    }
     if (!$social && $first['blocks'] === []) {
         $logs[] = '// pas d appel moteur : fichier silencieux, reponse figee';
         return rebecca_finish([
@@ -930,6 +1031,13 @@ function rebecca_run(string $userMessage, array $history, array $keys, string $p
         ], $userMessage, $history, $deep);
     }
     $blocks = $first['blocks'];
+    if (!empty($sectionTitle)) {
+        $sectionBlock = rebecca_section_block($memory['text'], $sectionTitle);
+        if ($sectionBlock !== null) {
+            $blocks = rebecca_merge([$sectionBlock], $blocks);
+            $logs[] = '// section injectee : ' . $sectionTitle . ' l.' . $sectionBlock['startLine'] . '-' . $sectionBlock['endLine'];
+        }
+    }
     $corrective = false;
     for ($round = 0; $round < 3; $round++) {
         $messages = rebecca_messages(REBECCA_PERSONA, rebecca_evidence($blocks), $history, $userMessage, $social, $corrective);
@@ -966,7 +1074,7 @@ function rebecca_run(string $userMessage, array $history, array $keys, string $p
         if (!$social && $blocks !== [] && rebecca_denies($call['text'])) {
             $logs[] = '// le second passage nie encore : la reponse est ecartee, les blocs restent';
             return rebecca_finish([
-                'reply' => "Le moteur contredisait le fichier, je ne garde pas sa phrase. Les passages sont dans le journal, sans ajout.",
+                'reply' => "Je n'ai pas trouve de reponse fiable dans le fichier pour cette question. Les passages trouves sont dans le journal. Essayer avec un nom, une date ou un lieu.",
                 'logs' => $logs,
                 'blocks' => $blocks,
                 'engine' => $call['engineName'],

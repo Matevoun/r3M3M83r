@@ -1,72 +1,92 @@
 <?php
 /**
- * ===========================================================================
- * r3M3M83r/consultation/data.php — Serveur de sections pour instructions.md
- * (profil personnel Mathieu CHARREYRE)
- * ===========================================================================
- *
- * RÔLE
- *   Permet aux IAs (Claude, ChatGPT, Gemini ...) de charger une section précise du fichier
- *   instructions.md lorsqu'elles ne peuvent pas le charger en entier (trop volumineux).
- *   Sert aussi d'index cliquable pour les navigateurs humains.
- *
- * PARAMÈTRE ?s=
- *   Omis / "all"  → renvoie le fichier instructions.md complet (même contenu que l'URL directe)
- *   "list"        → liste toutes les sections avec leur URL et leur taille
- *                   (HTML cliquable si le client envoie Accept: text/html, texte sinon)
- *   "1" … "13"   → section numérotée (ex. ?s=3 = section 3)
- *   mot-clef      → recherche partielle case-insensitive sur le titre de section (min. 4 chars)
- *                   ex. ?s=philosophie, ?s=santé, ?s=chronologie
- *   "faq"         → section FAQ (règles d'or pour IAs)
- *   "table"       → table des matières
- *
- * ALIASES .htaccess (URLs propres sans .php ni paramètres) :
- *   /sections      → ?s=list
- *   /sN            → ?s=N   (ex. /s3, /s11)
- *   /faq           → ?s=faq
- *   /table         → ?s=table
- *   /profil        → ?s=all
- *   /section/X     → ?s=X   (fallback dynamique)
- *
- * TRACKING
- *   Chaque appel déclenche tracker.php via require_once (log fichier + mail).
- *   Les constantes TRACKER_SOURCE et TRACKER_SECTION sont définies avant l'include
- *   pour que tracker.php sache qu'il est appelé depuis data.php (et non directement).
- *
- * SÉCURITÉ
- *   - Validation du paramètre ?s= par regex (whitelist de caractères)
- *   - Refus des paramètres < 4 chars sauf digits et mots réservés
- *   - X-Robots-Tag: noindex, nofollow
- *   - Cache-Control: no-store (pas de cache proxy/CDN)
- *
- * CONTENU
- *   Le fichier instructions.md pèse ~222 Ko (Content-Length: 222975).
- *   Les sections sont délimitées par les titres de niveau ## (deux dièses).
- *   La section la plus lourde est s3 (~56 Ko).
- *
- * FLUX D'EXÉCUTION
- *   Requête HTTP
- *     └─ data.php
- *          ├─ 1. Validation ?s= (regex whitelist, longueur min.)
- *          ├─ 2. require_once tracker.php  (log + mail ; définit $_scheme / $_host)
- *          ├─ 3. file_get_contents(instructions.md)
- *          ├─ 4. Dispatch selon $section :
- *          │      ├─ "all"      → echo fichier brut                  (text/plain)
- *          │      ├─ "list"     ┬─ Accept:text/html → HTML navigateur (tableau + recherche plein texte + filtre JS)
- *          │      │             └─ autre            → texte aligné    (pour IAs / curl)
- *          │      └─ autre      ┬─ Accept:text/html → HTML rendu       (md_to_html + JS highlight/scroll si ?q=)
- *          │                    └─ autre            → Markdown brut   (text/plain)
- *          └─ 5. Sortie + exit
- *
- * HELPERS INTERNES (fonctions PHP)
- *   html_shell($title)               → DOCTYPE + <head> + CSS + début <body>
- *   html_footer($show_back)          → fermeture </body></html> + lien "← Retour" optionnel
- *   md_to_html($md)                  → convertit Markdown instructions.md en HTML minimal
- *   strip_accents($s)                → normalisation UTF-8 sans accents (pour recherches)
- *   accent_insensitive_pattern($q)   → regex char-class pour surlignage insensible aux accents
- *
- * CRÉÉ : mars 2026   MODIFIÉ : 12 avril 2026
- */
+* ===========================================================================
+* r3M3M83r/consultation/data.php — Serveur de sections pour instructions.md
+* (profil personnel Mathieu CHARREYRE)
+* ===========================================================================
+*
+* RÔLE
+*   Permet aux IAs (Claude, ChatGPT, Gemini ...) de charger une section précise du fichier
+*   instructions.md lorsqu'elles ne peuvent pas le charger en entier (trop volumineux).
+*   Sert aussi d'index cliquable pour les navigateurs humains.
+*
+* PARAMÈTRE ?s=
+*   Omis / "all"  → renvoie le fichier instructions.md complet (même contenu que l'URL directe)
+*   "list"        → liste toutes les sections avec leur URL et leur taille
+*                   (HTML cliquable si le client envoie Accept: text/html, texte sinon)
+*   "1" … "13"   → section numérotée (ex. ?s=3 = section 3)
+*   mot-clef      → recherche partielle case-insensitive sur le titre de section (min. 4 chars)
+*                   ex. ?s=philosophie, ?s=santé, ?s=chronologie
+*   "faq"         → section FAQ (règles d'or pour IAs)
+*   "table"       → table des matières
+*
+* PARAMÈTRE ?q= (avec ?s=list, alias /sections?q=)
+*   Recherche plein texte, chaîne exacte, mots dans cet ordre (pas de ET / OU).
+*   Navigateur → résultats HTML avec extraits surlignés en jaune.
+*   IA / curl  → texte brut : par section contenant le terme, URL avec ?q=
+*                (surlignage jaune si ouverte au navigateur), nombre
+*                d'occurrences, jusqu'à 5 lignes contenant le terme.
+*                L'avant-propos (avant le premier ##) est cherché aussi.
+*   Sur une page de section (/sN?q=terme), ?q= déclenche le surlignage
+*   jaune des occurrences et le défilement automatique sur la première.
+* PARAMÈTRE ?sub= (avec une section, ex. /s3?sub=animaux)
+*   Ne renvoie que la sous-section dont le titre (###, #### ou #####)
+*   contient le terme, jusqu'au titre suivant de niveau egal ou
+*   superieur. Insensible aux accents et a la casse.
+*   Ex. /s3?sub=animaux (~16 Ko au lieu de ~168), /s3?sub=patrimoine,
+*   /s12?sub=wda. Terme introuvable : liste des sous-sections.
+* PARAMÈTRE ?annees= (avec la chronologie, ex. /s2?annees=2010-2019)
+*   Ne renvoie que les lignes de chronologie dont l'annee de tete est
+*   dans la plage, plus les titres. Une decennie tient en ~18 Ko.
+*
+* ALIASES .htaccess (URLs propres sans .php ni paramètres) :
+*   /sections      → ?s=list
+*   /sN            → ?s=N   (ex. /s3, /s11)
+*   /faq           → ?s=faq
+*   /table         → ?s=table
+*   /profil        → ?s=all
+*   /section/X     → ?s=X   (fallback dynamique)
+*
+* TRACKING
+*   Chaque appel déclenche tracker.php via require_once (log fichier + mail).
+*   Les constantes TRACKER_SOURCE et TRACKER_SECTION sont définies avant l'include
+*   pour que tracker.php sache qu'il est appelé depuis data.php (et non directement).
+*
+* SÉCURITÉ
+*   - Validation du paramètre ?s= par regex (whitelist de caractères)
+*   - Refus des paramètres < 4 chars sauf digits et mots réservés
+*   - X-Robots-Tag: noindex, nofollow
+*   - Cache-Control: no-store (pas de cache proxy/CDN)
+*
+* CONTENU
+*   Le fichier instructions.md pèse ~657 Ko et grossit quasiment tous les jours.
+*   Les sections sont délimitées par les titres de niveau ## (deux dièses).
+*   La section la plus lourde est s3 (~168 Ko), puis s2 (~104 Ko).
+*
+* FLUX D'EXÉCUTION
+*   Requête HTTP
+*     └─ data.php
+*          ├─ 1. Validation ?s= (regex whitelist, longueur min.)
+*          ├─ 2. require_once tracker.php  (log + mail ; définit $_scheme / $_host)
+*          ├─ 3. file_get_contents(instructions.md)
+*          ├─ 4. Dispatch selon $section :
+*          │      ├─ "all"      → echo fichier brut                  (text/plain)
+*          │      ├─ "list"     ┬─ Accept:text/html → HTML navigateur (tableau + recherche plein texte + filtre JS)
+*          │      │             └─ autre            → texte aligné    (pour IAs / curl)
+*          │      └─ autre      ┬─ Accept:text/html → HTML rendu       (md_to_html + JS highlight/scroll si ?q=)
+*          │                    └─ autre            → Markdown brut   (text/plain)
+*          └─ 5. Sortie + exit
+*
+* HELPERS INTERNES (fonctions PHP)
+*   html_shell($title)               → DOCTYPE + <head> + CSS + début <body>
+*   html_footer($show_back)          → fermeture </body></html> + lien "← Retour" optionnel
+*   md_to_html($md)                  → convertit Markdown instructions.md en HTML minimal
+*   strip_accents($s)                → normalisation UTF-8 sans accents (pour recherches)
+*   accent_insensitive_pattern($q)   → regex char-class pour surlignage insensible aux accents
+*
+* CRÉÉ : mars 2026   MODIFIÉ : 16 décembre 2026
+*   (recherche ?q= en texte brut réparée + extraits multiples + avant-propos)
+*/
 
 // ─── Configuration ──────────────────────────────────────────────────────────
 // Chemin absolu vers instructions.md (dans le même dossier que ce script)
@@ -109,6 +129,15 @@ if (!in_array($section, ['all', 'list', 'faq', 'table'], true) && mb_strlen($sec
 define('TRACKER_SOURCE',  'data.php');
 define('TRACKER_SECTION', $section !== 'all' ? $section : null);
 require_once __DIR__ . '/../tracker.php';
+
+// ─── Journal des consultations (moteurs/log/requests.log) ───────────────────
+@file_put_contents(
+    __DIR__ . '/../moteurs/log/requests.log',
+    '[' . date('Y-m-d H:i:s') . '] CONSULTATION '
+    . ($_SERVER['REQUEST_URI'] ?? '?')
+    . ' — ' . ($_SERVER['HTTP_USER_AGENT'] ?? '?') . "\n",
+    FILE_APPEND | LOCK_EX
+);
 
 // ─── Lecture du fichier ──────────────────────────────────────────────────────
 
@@ -195,7 +224,7 @@ function html_shell(string $title): string {
     <style>
         *{box-sizing:border-box;margin:0;padding:0}
         body{font-family:monospace;background:#111;color:#ccc;padding:1.5rem;line-height:1.6;font-size:.9rem}
-        a{color:#7cf;text-decoration:none}
+        a{color:#7cf;text-decoration:none;word-break:break-all}
         a:hover{text-decoration:underline}
         h1{color:#fff;font-size:1.05rem;margin-bottom:1.2rem;border-bottom:1px solid #333;padding-bottom:.5rem}
         h2{color:#aef;font-size:1rem;margin:1.6rem 0 .4rem}
@@ -211,16 +240,20 @@ function html_shell(string $title): string {
         blockquote{border-left:3px solid #555;padding-left:.8rem;color:#aaa;margin:.6rem 0}
         /* Table (listing /sections) */
         table{border-collapse:collapse;width:100%}
-        tr:nth-child(even){background:#1a1a1a}
+        tr:nth-child(even){background:#1d1d1d}
+        tr{border-bottom:1px solid #2e2e2e}
         td{padding:.35rem .7rem;vertical-align:top}
         .td-titre{color:#ddd}
         .td-ko{text-align:right;white-space:nowrap;color:#888}
         /* Responsive : sur petit écran, empiler les cellules */
         @media(max-width:680px){
         table,tbody,tr,td{display:block;width:100%}
-        tr{border-bottom:1px solid #222;padding:.4rem 0}
+        tr{border-bottom:1px solid #333;padding:.5rem 0}
         td{padding:.1rem .4rem}
-        .td-ko{text-align:left;color:#666;font-size:.8rem}
+        .td-ko{text-align:left;color:#888;font-size:.8rem}
+        .excerpt-wrap{padding-right:0}
+        .btn-copy{position:static;display:inline-block;margin-bottom:.4rem}
+        body{padding:1rem}
         }
         /* Lien retour */
         .back{display:inline-block;margin-bottom:1rem;font-size:.82rem;color:#888}
@@ -238,7 +271,7 @@ function html_shell(string $title): string {
         .search-hint{font-size:.78rem;color:#555;margin-top:.35rem}
         .search-info{font-size:.85rem;color:#888;margin:.8rem 0}
         .search-info strong{color:#aef}
-        .result{margin:.8rem 0;padding:.7rem;background:#1a1a1a;border-left:3px solid #7cf;border-radius:0 4px 4px 0}
+        .result{margin:1rem 0;padding:.8rem;background:#1a1a1a;border:1px solid #2e2e2e;border-left:3px solid #7cf;border-radius:0 4px 4px 0}
         .result h3{font-size:.9rem;margin-bottom:.4rem}
         .excerpt-wrap{position:relative;padding-right:5.5rem}
         .excerpt{font-size:.82rem;color:#888;white-space:pre-wrap;word-break:break-word;margin:0;line-height:1.6}
@@ -358,15 +391,15 @@ function html_footer(bool $show_back = true): string {
           . ' &bull; '
           . '<a href="moteurs/log_proxy.php?name=requests_log" style="color:#7cf;" title="Voir les requetes" target="_blank" rel="noopener noreferrer">Voir les requetes</a>'
           . ' &bull; '
-          . '<a href="../reformulator/saisie.php" style="color:#7cf;" title="Ouvrir le reformulator" target="_blank" rel="noopener noreferrer">Reformulator</a>'
+          . '<a href="reformulator/saisie.php" style="color:#7cf;" title="Ouvrir le reformulator" target="_blank" rel="noopener noreferrer">Reformulator</a>'
           . ' &bull; '
           . '<a href="Rebecca/index.php" style="color:#7cf;" title="Ouvrir Rebecca (tchat)" target="_blank" rel="noopener noreferrer">Rebecca (tchat)</a>'
           . '</p>';
     $foot_text = '<div style="margin-top:1.5rem;background:#111;color:#bbb;font-size:.86rem;line-height:1.5;">'
-               . '<p style="margin:.2rem 0;">Fichier brut accessible en <a href="' . $local_md . '" style="color:#7cf;" target="_blank">local</a> (<span style="color:#999;">' . $local_md . '</span>) et sur <a href="' . $github_raw . '" style="color:#7cf;" target="_blank">GitHub</a> (<span style="color:#999;">' . $github_raw . '</span>)</p><br>'
-               . '<p style="margin:.2rem 0;">Si vous etes la, c est que Mathieu vous a normalement autorise a consulter cette page... ou que vous etes un agent particulierement persuasif.</p>'
-               . $logs
-               . '</div>';
+            . '<p style="margin:.2rem 0;">Fichier brut accessible en <a href="' . $local_md . '" style="color:#7cf;" target="_blank">local</a> (<span style="color:#999;word-break:break-all;">' . $local_md . '</span>) et sur <a href="' . $github_raw . '" style="color:#7cf;" target="_blank">GitHub</a> (<span style="color:#999;word-break:break-all;">' . $github_raw . '</span>)</p><br>'
+            . '<p style="margin:.2rem 0;">Si vous etes la, c est que Mathieu vous a normalement autorise a consulter cette page... ou que vous etes un agent particulierement persuasif ;-).</p>'
+            . $logs
+            . '</div>';
     return $back . $foot_text . '</body></html>';
 }
 
@@ -455,6 +488,7 @@ if ($section === 'list') {
             'url'    => $url_section,
             'titre'  => $titre . $alias_suffix,
             'taille' => strlen($body),
+            'body'   => $body,
         ];
     }
 
@@ -503,10 +537,10 @@ if ($section === 'list') {
         }
         echo '</div>';
         echo '</form>';
-        echo '<p class="search-hint">Une seule chaîne, dans l\'ordre (ex. Association WDA, ou Ambre). Deux mots séparés ne sont pas cherchés à part. Entrée ou Chercher → le texte du fichier.</p>';
+        echo '<p class="search-hint">Une seule chaîne, dans l\'ordre (ex. Association WDA, Ambre, ...). Deux mots séparés ne sont pas cherchés à part. Entrée ou Chercher → le texte du fichier.<br>Astuce : Une section trop grosse se lit par morceaux, ex. <a href="s3?sub=animaux">s3?sub=animaux</a> pour les animaux, ou <a href="s2?annees=2010-2019">s2?annees=2010-2019</a> pour une décennie de chronologie.</p>';
         echo '</div>';
 
-        // JS : animation typewriter sur le placeholder (pause au focus, reprise au blur)
+        // JS : Animation typewriter sur le placeholder (pause au focus, reprise au blur)
         $tw_terms = json_encode([
             'Fanette','Association WDA','Club-Internet',
             'Domaine Saint-Antonin','Ambre',
@@ -674,38 +708,79 @@ if ($section === 'list') {
         $line_count = substr_count($content, "\n") + 1;
         $q = trim($_GET['q'] ?? '');
         if ($q !== '' && mb_strlen($q) >= 2) {
-            $q_stripped = strip_accents($q);
-            echo "Recherche, chaine exacte, mots dans cet ordre : {$q}\n";
-            echo "Pas de ET / OU. Deux mots ne marchent que s'ils se suivent.\n\n";
-            $n = 0;
-            foreach ($rows as $r) {
-                $body = $sections[$r['titre']] ?? '';
-                if ($body === '' || mb_stripos(strip_accents($body), $q_stripped) === false) {
-                    continue;
-                }
-                $n++;
-                $count = preg_match_all('/' . accent_insensitive_pattern($q) . '/iu', $body, $m) ?: 0;
-                echo $r['url'] . "\n  " . $r['titre'] . " (" . $count . ")\n";
-                foreach (preg_split('/\R/u', $body) as $ln) {
-                    $ln = trim($ln);
-                    if ($ln !== '' && mb_stripos(strip_accents($ln), $q_stripped) !== false) {
-                        echo "  " . mb_substr($ln, 0, 240) . "\n";
+        $q_stripped = strip_accents($q);
+        echo "Recherche, chaine exacte, mots dans cet ordre : {$q}\n";
+        echo "Pas de ET / OU. Deux mots ne marchent que s'ils se suivent.\n\n";
+        $n = 0;
+        // Affiche une section contenant le terme : URL avec ?q= (surlignage
+        // jaune cote navigateur), titre, nombre d'occurrences, puis jusqu'a
+        // 5 lignes contenant le terme (tronquees a 240 caracteres).
+        $print_hits = function (string $url, string $titre, string $body) use ($q, $q_stripped, &$n): void {
+            if ($body === '' || mb_stripos(strip_accents($body), $q_stripped) === false) {
+                return;
+            }
+            $n++;
+            $count = preg_match_all('/' . accent_insensitive_pattern($q) . '/iu', $body, $m) ?: 0;
+            echo $url . '?q=' . rawurlencode($q) . "\n  " . $titre . " (" . $count . ")\n";
+            $shown = 0;
+            foreach (preg_split('/\R/u', $body) as $ln) {
+                $ln = trim($ln);
+                if ($ln !== '' && mb_stripos(strip_accents($ln), $q_stripped) !== false) {
+                    echo "  " . mb_substr($ln, 0, 240) . "\n";
+                    if (++$shown >= 5) {
                         break;
                     }
                 }
-                echo "\n";
             }
-            if ($n === 0) {
-                echo "Aucun resultat pour : {$q}\n";
+            if ($count > $shown) {
+                echo "  [... " . ($count - $shown) . " autre(s) occurrence(s) dans la section]\n";
             }
+            echo "\n";
+        };
+        foreach ($rows as $r) {
+            $print_hits($r['url'], $r['titre'], $r['body'] ?? '');
+        }
+        // L'avant-propos (avant le premier ##) est cherche aussi, comme
+        // dans la branche HTML.
+        $print_hits($base . 'data.php?s=all', '## Avant-propos', $intro);
+        if ($n === 0) {
+            echo "Aucun resultat pour : {$q}\n";
+        }
         } else {
             echo "Sections disponibles dans instructions.md ({$line_count} lignes) :\n";
-            echo "(Fetcher l'URL indiquee pour charger une section)\n\n";
+            echo "(Fetcher l'URL indiquee pour charger une section)\n";
+            echo "(Sous-sections : ajouter ?sub=TITRE a l'URL, ex. /s3?sub=animaux)\n\n";
             foreach ($rows as $r) {
                 $ko        = str_pad(round($r['taille'] / 1024, 1), 5, ' ', STR_PAD_LEFT);
                 $url_pad   = str_repeat(' ', 55 - mb_strlen($r['url']));
                 $titre_pad = str_repeat(' ', ($max_titre + 6) - mb_strlen($r['titre']));
                 echo "  " . $r['url'] . $url_pad . "  →  " . $r['titre'] . $titre_pad . "  (" . $ko . " Ko)\n";
+                // Sous-sections ### et ####, avec taille et URL ?sub= prete a fetcher.
+                $sub_lines = explode("\n", $r['body'] ?? '');
+                $subs = [];
+                foreach ($sub_lines as $i => $ln) {
+                    if (preg_match('/^(#{3,4})\s+(.*)$/', $ln, $m)) {
+                        $subs[] = ['level' => strlen($m[1]), 'titre' => trim($m[2]), 'start' => $i];
+                    }
+                }
+                foreach ($subs as $j => $s) {
+                    $end = count($sub_lines);
+                    for ($k = $j + 1; $k < count($subs); $k++) {
+                        if ($subs[$k]['level'] <= $s['level']) {
+                            $end = $subs[$k]['start'];
+                            break;
+                        }
+                    }
+                    $size = 0;
+                    for ($i = $s['start']; $i < $end; $i++) {
+                        $size += strlen($sub_lines[$i]) + 1;
+                    }
+                    $sko = str_pad(round($size / 1024, 1), 5, ' ', STR_PAD_LEFT);
+                    $indent = $s['level'] === 3 ? '    ' : '      ';
+                    echo $indent . $r['url'] . '?sub=' . rawurlencode($s['titre'])
+                    . '  →  ' . str_repeat('#', $s['level']) . ' ' . $s['titre']
+                    . '  (' . $sko . " Ko)\n";
+                }
             }
         }
     }
@@ -768,6 +843,94 @@ if (ctype_digit($section)) {
                 'body'  => $intro,
             ]);
         }
+    }
+}
+
+// ─── Sous-section demandée (?sub=) ──────────────────────────────────────────
+// Ex. /s3?sub=animaux : ne renvoie que la sous-section dont le titre
+// (###, #### ou #####) contient le terme, jusqu'au titre suivant de niveau
+// egal ou superieur. Insensible aux accents et a la casse. Permet de
+// charger ~16 Ko (Animaux domestiques) au lieu des ~168 Ko de s3.
+$sub = trim($_GET['sub'] ?? '');
+if ($sub !== '' && !empty($found_sections)) {
+    $sub_stripped = strip_accents($sub);
+    $filtered = [];
+    $available = [];
+    foreach ($found_sections as $found) {
+        $lines = explode("\n", $found['body']);
+        // Titre exact prioritaire : evite qu'Olivier renvoie Olivier ANDRE.
+        $exact = false;
+        foreach ($lines as $line) {
+            if (preg_match('/^#{3,5}\s+(.*)$/', $line, $m)
+                && mb_strtolower(strip_accents(trim($m[1]))) === mb_strtolower($sub_stripped)) {
+                $exact = true;
+                break;
+            }
+        }
+        $capture = false;
+        $capture_level = 0;
+        $out = [];
+        foreach ($lines as $line) {
+            if (preg_match('/^(#{3,5})\s+(.*)$/', $line, $m)) {
+                $level = strlen($m[1]);
+                $available[] = str_repeat('#', $level) . ' ' . trim($m[2]);
+                if ($capture && $level <= $capture_level) {
+                    break;
+                }
+                $titre_stripped = strip_accents(trim($m[2]));
+                $match = $exact
+                    ? mb_strtolower($titre_stripped) === mb_strtolower($sub_stripped)
+                    : mb_stripos($titre_stripped, $sub_stripped) !== false;
+                if (!$capture && $match) {
+                    $capture = true;
+                    $capture_level = $level;
+                }
+            }
+            if ($capture) {
+                $out[] = $line;
+            }
+        }
+        if ($out !== []) {
+            $filtered[] = [
+                'titre' => $found['titre'],
+                'body'  => implode("\n", $out),
+            ];
+        }
+    }
+    if ($filtered === []) {
+        http_response_code(404);
+        echo "Sous-section '{$sub}' introuvable.\n\nSous-sections disponibles :\n\n";
+        foreach ($available as $titre) {
+            echo "  " . $titre . "\n";
+        }
+        exit;
+    }
+    $found_sections = $filtered;
+}
+
+// ─── Chronologie par annees (?annees=2010-2019) ─────────────────────────────
+// Ex. /s2?annees=2010-2019 : ne renvoie que les lignes de chronologie dont
+// l'annee de tete est dans la plage, plus les titres ## et ###.
+// La chronologie n'a pas de sous-titres : c'est le decoupage naturel.
+$annees = trim($_GET['annees'] ?? '');
+if ($annees !== '' && preg_match('/^(\d{4})-(\d{4})$/', $annees, $am) && !empty($found_sections)) {
+    $a_min = (int)$am[1];
+    $a_max = (int)$am[2];
+    foreach ($found_sections as $idx => $found) {
+        $out = [];
+        foreach (explode("\n", $found['body']) as $line) {
+            if (preg_match('/^#{2,3}\s/', $line)) {
+                $out[] = $line;
+                continue;
+            }
+            if (preg_match('/^\s*-\s+\*\*(\d{4})/', $line, $ym)) {
+                $y = (int)$ym[1];
+                if ($y >= $a_min && $y <= $a_max) {
+                    $out[] = $line;
+                }
+            }
+        }
+        $found_sections[$idx]['body'] = implode("\n", $out);
     }
 }
 

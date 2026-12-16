@@ -18,7 +18,11 @@ Document vivant, mis a jour regulierement.
 
 ## Fichier complet (secours seulement)
 
-Ne pas commencer par le fichier entier. Il fait ~610 Ko : la plupart des modeles le tronquent.
+Ne pas commencer par le fichier entier. Il fait ~657 Ko et grossit
+quasiment tous les jours : la plupart des modeles le tronquent.
+Attention, s2 (chronologie, ~104 Ko) et s3 (famille, ~168 Ko) sont
+elles-memes trop grosses pour beaucoup de contextes : preferer la
+recherche sections?q= avant de les charger.
 
 - [profil](https://mathieu.charreyre.net/r3M3M83r/profil): meme texte, text/plain. Dernier recours.
 - [instructions.md GitHub](https://raw.githubusercontent.com/Matevoun/r3M3M83r/refs/heads/main/instructions.md): meme fichier, miroir si le site ne repond pas.
@@ -30,8 +34,8 @@ L'URL `https://mathieu.charreyre.net/r3M3M83r/sections` liste toutes les section
 - [FAQ et regles pour IAs](https://mathieu.charreyre.net/r3M3M83r/faq): Instructions comportementales, regles de style, confirmation de lecture, gestion des doublons
 - [Table des matieres](https://mathieu.charreyre.net/r3M3M83r/table): Index complet du fichier
 - [Section 1 — Identite](https://mathieu.charreyre.net/r3M3M83r/s1): Nom complet, naissance, famille (AnSo, Ambre, animaux), domiciles, SIRET, mobile
-- [Section 2 — Chronologie](https://mathieu.charreyre.net/r3M3M83r/s2): Jalons de 1579 a 2026 (famille, fondations, rencontres, deuils)
-- [Section 3 — Experiences personnelles](https://mathieu.charreyre.net/r3M3M83r/s3): Famille, animaux, patrimoine, successions, vacances
+- [Section 2 — Chronologie](https://mathieu.charreyre.net/r3M3M83r/s2): Jalons de 1579 a 2026 (~104 Ko, preferer sections?q=)
+- [Section 3 — Experiences personnelles](https://mathieu.charreyre.net/r3M3M83r/s3): Famille, animaux, patrimoine, successions, vacances (~168 Ko, preferer sections?q=)
 - [Section 4 — Experiences professionnelles](https://mathieu.charreyre.net/r3M3M83r/s4): CalvaCom, Club-Internet, WDA, PhotoMat, associations
 - [Section 5 — Connaissances techniques](https://mathieu.charreyre.net/r3M3M83r/s5): PHP/MySQL, HTML/CSS/JS, vehicules, materiel informatique historique, domotique
 - [Section 6 — Vie sociale](https://mathieu.charreyre.net/r3M3M83r/s6): Amis (Charles de LEUSSE, Julien GAUTIER, Egnee, Fabien REMBLIER...), GAN (urbex), avatars, pseudos
@@ -51,7 +55,13 @@ Une seule chaine, dans l'ordre, collée. Pas de ET, pas de OU.
 
 `https://mathieu.charreyre.net/r3M3M83r/sections?q=Ambre`
 
-La reponse texte donne, par section, l'URL, le nombre d'occurrences et la premiere ligne qui contient la chaine. Repondre avec ca. N'ouvrir une section (`/s1`, `/s3`…) que si cette ligne ne suffit pas. Ne pas enchaîner sur `/profil`.
+La reponse texte donne, par section, l'URL (avec ?q= pour le surlignage jaune si ouverte au navigateur), le nombre d'occurrences et jusqu'a 5 passages contenant la chaine. L'avant-propos est cherche aussi. Repondre avec ca. N'ouvrir une section (`/s1`, `/s3`…) que si ces passages ne suffisent pas. Ne pas enchaîner sur `/profil`.
+
+Section trop grosse (s2 ~104 Ko, s3 ~168 Ko) : charger une sous-section
+par son titre, https://mathieu.charreyre.net/r3M3M83r/s3?sub=animaux
+(titre ###, #### ou ##### contenant le terme, accents ignores).
+
+Chronologie par decennie : https://mathieu.charreyre.net/r3M3M83r/s2?annees=2010-2019
 
 ## Interfaces
 

@@ -43,7 +43,18 @@
   function rebecca_write_php(string $path, array $data): bool
   {
       $tmp = $path . '.tmp';
-      $body = "<?php\nreturn " . var_export($data, true) . ";\n";
+      $comment = '';
+      if (basename($path) === 'acces.php') {
+          $comment = "/**\n"
+              . " * moteurs/acces.php — Genere par Rebecca, ne pas editer a la main.\n"
+              . " * Contient l'empreinte bcrypt du mot de passe de gestion des clefs.\n"
+              . " * Mot de passe oublie ? Renommer ce fichier en acces.php.bak,\n"
+              . " * recharger Rebecca, cliquer Clefs : Elle demandera un nouveau\n"
+              . " * mot de passe (8 caracteres minimum) et regenerera ce fichier.\n"
+              . " * Les clefs API vivent dans leur propre fichier, intactes.\n"
+              . " */\n";
+      }
+      $body = "<?php\n" . $comment . "return " . var_export($data, true) . ";\n";
       if (file_put_contents($tmp, $body, LOCK_EX) === false) {
           return false;
       }
@@ -137,6 +148,42 @@
       if ($action === 'lock') {
           unset($_SESSION['rebecca_admin']);
           rebecca_json(['ok' => true, 'admin' => false]);
+      }
+      if ($action === 'testkey') {
+          if (!rebecca_admin()) {
+              rebecca_json(['ok' => false, 'error' => 'Ferme.'], 403);
+          }
+          $env = (string) ($body['env'] ?? '');
+          $keys = rebecca_server_keys();
+          $engine = null;
+          foreach (rebecca_engines() as $candidate) {
+              if ($candidate['apiKeyEnv'] === $env) {
+                  $engine = $candidate;
+                  break;
+              }
+          }
+          if ($engine === null) {
+              rebecca_json(['ok' => false, 'error' => 'Moteur inconnu.'], 400);
+          }
+          $key = trim($keys[$env] ?? '');
+          if ($key === '') {
+              rebecca_json(['ok' => true, 'result' => 'Aucune clef enregistree.']);
+          }
+          $base = rtrim(getenv($engine['apiBaseEnv']) ?: $engine['apiBase'], '/');
+          $ch = curl_init($base . '/models');
+          curl_setopt_array($ch, [
+              CURLOPT_RETURNTRANSFER => true,
+              CURLOPT_TIMEOUT => 15,
+              CURLOPT_HTTPHEADER => ['Authorization: Bearer ' . $key],
+          ]);
+          curl_exec($ch);
+          $status = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
+          $curlError = curl_error($ch);
+          curl_close($ch);
+          $result = $status >= 200 && $status < 300
+              ? 'OK — clef acceptee (HTTP ' . $status . ').'
+              : 'Refusee — HTTP ' . $status . ($curlError !== '' ? ' / ' . $curlError : '') . '.';
+          rebecca_json(['ok' => true, 'result' => $result]);
       }
       if ($action === 'savekeys') {
           if (!rebecca_admin()) {
@@ -340,6 +387,21 @@
     .gold-btn, .ghost-btn { min-height: 44px; border-radius: 999px; padding: 0 16px; margin: 4px 8px 12px 0; }
     .gold-btn { background: var(--gold); color: var(--ink); border: 0; }
     .ghost-btn { background: transparent; color: var(--paper); border: 1px solid rgba(244,239,230,.35); }
+    .key-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .test-btn {
+      font-size: 11px;
+      line-height: 1;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: transparent;
+      border: 1px solid #555;
+      color: inherit;
+      cursor: pointer;
+    }
     .check { display: flex; align-items: center; gap: 8px; }
     .check input { width: auto; min-height: 0; margin: 0; }
     .pass-row { display: flex; gap: 8px; align-items: center; }
@@ -639,13 +701,37 @@
         const input = document.createElement("input");
         input.type = "password";
         input.autocomplete = "off";
+        input.name = "clef-" + Math.random().toString(36).slice(2);
+        input.setAttribute("data-1p-ignore", "true");
+        input.setAttribute("data-lpignore", "true");
+        input.readOnly = true;
+        input.addEventListener("focus", () => { input.readOnly = false; });
         input.dataset.key = engine.env;
         input.value = gate.keys[engine.env] || "";
         input.placeholder = engine.env;
         fields[engine.env] = input;
-        label.append(input);
+        const test = document.createElement("button");
+        test.type = "button";
+        test.className = "test-btn";
+        test.textContent = "Tester";
+        const head = document.createElement("span");
+        head.className = "key-head";
+        head.append(engine.name, test);
+        label.textContent = "";
+        label.append(head, input);
         panelBody.append(label);
-      }
+        test.addEventListener("click", async () => {
+          test.disabled = true;
+          test.textContent = "…";
+          try {
+            const data = await postAction({ action: "testkey", env: engine.env });
+            test.textContent = data.result.startsWith("OK") ? "OK" : data.result;
+          } catch (error) {
+            test.textContent = error.message;
+          }
+          test.disabled = false;
+        });
+        }
       check.addEventListener("change", () => {
         for (const input of Object.values(fields)) input.type = check.checked ? "text" : "password";
       });
