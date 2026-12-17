@@ -227,8 +227,10 @@ function html_shell(string $title): string {
         a{color:#7cf;text-decoration:none;word-break:break-all}
         a:hover{text-decoration:underline}
         h1{color:#fff;font-size:1.05rem;margin-bottom:1.2rem;border-bottom:1px solid #333;padding-bottom:.5rem}
-        h2{color:#aef;font-size:1rem;margin:1.6rem 0 .4rem}
-        h3{color:#cdf;font-size:.95rem;margin:1.2rem 0 .3rem}
+        h2{color:#aef;font-size:1.35rem;margin:2rem 0 .5rem;border-bottom:1px solid #345;padding-bottom:.3rem}
+        h3{color:#cdf;font-size:1.15rem;margin:1.6rem 0 .4rem}
+        h4{color:#def;font-size:1.02rem;margin:1.3rem 0 .35rem}
+        h5{color:#e8f0ff;font-size:.95rem;margin:1.1rem 0 .3rem;text-transform:uppercase;letter-spacing:.04em}
         p{margin:.5rem 0}
         ul,ol{margin:.4rem 0 .4rem 1.4rem}
         li{margin:.15rem 0}
@@ -341,7 +343,13 @@ function md_to_html(string $md): string {
         // HR
         if (preg_match('/^---+$/', $raw)) { $close_lists(); $html .= "<hr>\n"; continue; }
 
-        // Titres ## et ###
+        // Titres ## a #####
+        if (preg_match('/^##### (.+)$/', $raw, $m)) {
+            $close_lists(); $html .= '<h5>' . $inline(htmlspecialchars($m[1], ENT_QUOTES, 'UTF-8')) . "</h5>\n"; continue;
+        }
+        if (preg_match('/^#### (.+)$/', $raw, $m)) {
+            $close_lists(); $html .= '<h4>' . $inline(htmlspecialchars($m[1], ENT_QUOTES, 'UTF-8')) . "</h4>\n"; continue;
+        }
         if (preg_match('/^### (.+)$/', $raw, $m)) {
             $close_lists(); $html .= '<h3>' . $inline(htmlspecialchars($m[1], ENT_QUOTES, 'UTF-8')) . "</h3>\n"; continue;
         }
