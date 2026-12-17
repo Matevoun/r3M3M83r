@@ -412,13 +412,27 @@ function rebecca_clip_for_terms(string $text, int $cap, array $terms): string
 
 function rebecca_headings(string $markdown): array
 {
-    $titles = [];
-    foreach (preg_split("/\r\n|\n|\r/", $markdown) ?: [] as $line) {
-        if (preg_match('/^(#{3,5})\s+(.+)$/', $line, $match)) {
-            $titles[] = trim($match[2]);
-        }
-    }
-    return array_values(array_unique($titles));
+	$lines = preg_split("/\r\n|\n|\r/", $markdown) ?: [];
+	$entries = [];
+	$count = count($lines);
+	for ($i = 0; $i < $count; $i++) {
+		if (!preg_match('/^(#{3,4})\s+(.+)$/', $lines[$i], $match)) {
+			continue;
+		}
+		$title = trim($match[2]);
+		if (isset($entries[$title])) {
+			continue;
+		}
+		$preview = '';
+		for ($j = $i + 1; $j < $count && strlen($preview) < 60; $j++) {
+			if (preg_match('/^#{1,5}\s+/', $lines[$j])) {
+				break;
+			}
+			$preview .= ' ' . trim($lines[$j]);
+		}
+		$entries[$title] = $title . ' :: ' . mb_substr(trim(preg_replace('/\s+/', ' ', $preview)), 0, 60);
+	}
+	return array_values($entries);
 }
 
 function rebecca_section_block(string $markdown, string $title): ?array
@@ -449,6 +463,30 @@ function rebecca_section_block(string $markdown, string $title): ?array
                 'text' => rebecca_clip($text, 9000),
             ];
         }
+    }
+    // Repli : titre approche, on prend le titre reel au plus grand
+    // recouvrement de mots avec le titre designe.
+    $wantedWords = array_filter(explode(' ', $wanted), static fn (string $w): bool => strlen($w) > 2);
+    $best = null;
+    $bestScore = 0;
+    foreach ($lines as $line) {
+    if (!preg_match('/^(#{3,5})\s+(.+)$/', $line, $match)) {
+        continue;
+    }
+    $candidate = rebecca_fold(trim($match[2]));
+    $score = 0;
+    foreach ($wantedWords as $word) {
+        if (str_contains($candidate, $word)) {
+            $score++;
+        }
+    }
+    if ($score > $bestScore) {
+        $bestScore = $score;
+        $best = trim($match[2]);
+    }
+    }
+    if ($best !== null && $bestScore >= 2 && rebecca_fold($best) !== $wanted) {
+    return rebecca_section_block($markdown, $best);
     }
     return null;
 }
@@ -980,7 +1018,7 @@ function rebecca_run(string $userMessage, array $history, array $keys, string $p
     if (!preg_match('/^\s*(bonjour|salut|ca va|tu vas bien|merci)\b/i', $userMessage)) {
         $headings = rebecca_headings($memory['text']);
         $understand = rebecca_complete([
-            ['role' => 'system', 'content' => "Tu prepares une recherche dans le fichier memoire de Mathieu CHARREYRE. Voici ses sous-sections :\n" . implode("\n", $headings) . "\nOn te donne une question. Reponds en deux lignes exactement. Ligne 1 : 3 a 8 mots-clefs de recherche separes par des virgules. Ligne 2 : SECTION: suivi du titre exact, copie de la liste, de la sous-section la plus pertinente, ou SECTION: aucune. Pas d'autre texte."],
+            ['role' => 'system', 'content' => "Tu prepares une recherche dans le fichier memoire de Mathieu CHARREYRE. Voici ses sous-sections, titre :: debut du contenu :\n" . implode("\n", $headings) . "\nOn te donne une question. Reponds en trois lignes exactement. Ligne 1 : 3 a 8 mots-clefs de recherche separes par des virgules, chacun au singulier et sous sa forme la plus courte, sans terminaison de pluriel ni de conjugaison. Lignes 2 et 3 : SECTION: suivi d'un titre copie caractere pour caractere depuis la liste ci-dessus, avant le ::, sans rien ajouter. Choisis les deux sous-sections dont le contenu repond le mieux a la question, pas seulement le titre. SECTION: aucune si aucune ne convient. Pas d'autre texte."],
             ['role' => 'user', 'content' => $probe],
         ], $keys, $preferred);
         foreach ($understand['logs'] as $line) {

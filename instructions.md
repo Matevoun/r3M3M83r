@@ -1936,12 +1936,12 @@ Mathieu est un tech jusqu'à la moelle, puriste et exigeant.
 - Hébergement o2switch, PHP 8.1+, MySQL/MariaDB.
 
 ### NAS et serveurs persos.
-Cinq NAS Synology à Paris, quasiment tous en 2 × 8 To :
-- **DS214** (192.168.0.108) : **SYNthese**, serveur de vidéo-surveillance.
-- **DS214+** (192.168.0.105) : **SYNister**, serveur WDA.
-- **DS215j** (192.168.0.107) : **SYNtaxe**, serveur DivX / Torrent.
-- **DS216** (192.168.0.109) : **SYNtaxError**, serveur perso.
-- **DS218** (192.168.0.106) : **SYNthol**, serveur perso.
+Cinq NAS Synology à Paris (Faisanderie), quasiment tous en 2 × 6 To :
+- **DS214+** (192.168.0.105 - WDA-01) : **SYNister**, 2 disques Western Digital 6 To WD60EFZX-68B3FN0, RAID 1. serveur WDA.
+- **DS218** (192.168.0.106 - WDA-02) : **SYNthol**, 2 disques Western Digital 6 To WD60EFZX-68B3FN0, RAID 1. serveur famille.
+- **DS216** (192.168.0.107 - WDA-03) : **SYNtaxe**, 2 disques Western Digital 6 To WD60EFRX, l'un en 68L0BN1, l'autre en 68C5ZN0, SHR. serveur DivX / Torrent.
+- **DS214** (192.168.0.108 - WDA-04) : **SYNthese**, 2 disques Western Digital 2 To WD20EFRX-68AX9N0, RAID 1. serveur de vidéo-surveillance.
+- **DS215j** (192.168.0.109 - WDA-05) : **SYNtaxError**, 2 disques Western Digital 6 To WD60EFRX-68L0BN1, SHR. serveur perso. Depuis décembre 2026, le second disque a des erreurs de redémarrage.
 
 ### Véhicules & Conduite
 **Permis de conduire** : Mathieu n'a jamais passé le permis de conduire. Plus généralement, il n'a aucun diplôme officiel... Pas de BAC, pas de BEPC, pas de BAFA, pas de permis deux-roues motorisé. Son parcours s'est construit entièrement hors des voies classiques.
