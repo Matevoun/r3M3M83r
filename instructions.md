@@ -2107,6 +2107,7 @@ Hors bergerie : l'INMOTION S1 reste à Paris, dans l'entrée de la Faisanderie.
 Collectionneur depuis l'enfance, Mathieu a accumulé une quantité impressionnante de matériel informatique personnel au fil des ans, souvent récupéré, assemblé ou acheté pour ses besoins professionnels et personnels. Voici la liste exhaustive de ses machines, consoles et mobiles, telle que présentée sur le forum WDA (https://forum.wda-fr.org/viewtopic.php?t=761), avec dates, spécifications et contextes d'acquisition.
 
 #### Machines (Ordinateurs)
+##### Obsoletes
 - **1984** : Un Oric-Atmos offert par Stéphane VILLIERS. Avec quelques bouquins de BASIC, quelques jeux en cassettes ("FLIPPER", "CHESS"), un moniteur monochrome Zenith Model ZVM-123-EA de chez "General", et un lecteur de cassettes lambda noir. C'est à cause de cette bestiole que Mathieu est tombé dans la marmite du numérique.
 - **1989** : Un Commodore PC 40 III (Desktop 80286-12 Mhz / 1 Mo RAM / 40 Mo HDD en carte Winchester (ISA 16 Bits)), complet, avec Clavier/souris et moniteur VGA (s'il vous plait) d'origine. Le tout acheté par son paternel à la FNAC (donc très cher... plus de 25.000 Frs de l'époque). Il tournait initialement avec un MS-DOS 4.01 et Geoworks Ensemble 2.0.
 - **1992** : Un TARGA Series II (en grande tour) plus ou moins assemblé en magasin sur mesure, grâce à son cher Eric LANGOU et sa fameuse boutique "Computer Workshop" du 3 rue des Petits Hôtels, 75010 Paris (Une grande tour 80486dx2-66 Mhz / 32 Mo RAM / 250 Mo HDD IDE, et un lecteur CD Creative), pour la bagatelle de 14.990 Frs de l'époque. Il tournait initialement sous MS-DOS 5.00 et MS-Windows 3.1. Mathieu cherche à refaire cette config.
@@ -2125,11 +2126,13 @@ Collectionneur depuis l'enfance, Mathieu a accumulé une quantité impressionnan
 - **2017** : Un Portable TOSHIBA Satellite L775-13V (Intel Core i5 2410M - 2.30 Ghz / 8 Go RAM DDRIII / 500 Go HDD sATA 5400 rpm / DVD-RW DL) sous Windows 10 Famille 64.
 - **2018** : Un PC d'assemblage made by Mathieu-même (Une micro-tour HP-COMPAQ 500B MT motorisée par un Intel Core i3 2120 - 3.30 Ghz / 8 Go RAM DDR3 1333 Mhz / 440 Go HDD (320 Go sATA 7200 rpm + 120 Go sATA SSD) / Alim. Cooler Master GX 550W / DVD-RW DL en sATA / GeForce GTX 760 Ti 2 Go PCI Express), sous MS Windows 10 Home 64.
 - **2018** : Un Portable Apple MacBook Pro 2010 (A1278) (Intel Core2Duo - 2.66 Ghz / 4 Go RAM DDRIII / 320 Go HDD sATA 5400 rpm / DVD-RW DL) sous Mac OS X 10.13.5 (High Sierra).
-- **2019** : Un PC hp Z800 (bi-Xeon X5650 - 2,67 Ghz / 32 Go RAM DDRIII ECC / 250 Go sATA SSD + 1 To sATA 7200 rpm / DVD-RW DL sATA / GeForce GTX 1050 Ti 4 Go PCI Express), sous MS Windows 10 Pro. 64. Actuellement, Mathieu utilise en parallèle :
-- **2014 (04/09/2014)** : Un Apple Mac mini Late-2012 (Intel Core i7 - 2.30 GHz (3615QM) / 16 Go RAM DDRIII 1600 Mhz / 1 To HDD sATA 5400 rpm) (remplacé depuis par un SSD Crucial 500 Go) actuellement sous Mac OS 12.7.6 (Monterey). (Acheté le 04 septembre 2014 pour 759,95 euros à la FNAC des Champs-Elysées, Paris.)
+- **2019** : Un PC hp Z800 (bi-Xeon X5650 - 2,67 Ghz / 32 Go RAM DDRIII ECC / 250 Go sATA SSD + 1 To sATA 7200 rpm / DVD-RW DL sATA / GeForce GTX 1050 Ti 4 Go PCI Express), sous MS Windows 10 Pro. 64.
+##### Actuelles
+Actuellement, Mathieu utilise en parallèle :
+- **2014 (04/09/2014)** : Un Apple Mac mini Late-2012 (Intel Core i7 - 2.30 GHz (3615QM) / 16 Go RAM DDRIII 1600 Mhz / 1 To HDD sATA 5400 rpm) (remplacé depuis par un SSD Crucial 500 Go) actuellement sous Mac OS 12.7.6 (Monterey). (Acheté le 04 septembre 2014 pour 759,95 euros à la FNAC des Champs-Elysées, Paris.). Utilisé actuellement dans la salle des archives de Saint-Antonin (poste de numérisation).
 - **2021** : Un ChromeBook Acer Spin CP713 (Intel Core i3 - 2.10 GHz (10110U) / 8 Go RAM / 128 Go SSD HDD sATA), sous ChromeOS. (Acheté le 26 Novembre 2021 pour 599,63 euros à la FNAC des Ternes, Paris.)
-- **2022** : Un Apple iMac 27" 2013 (Intel Core i5 - 3.40 GHz / 16 Go RAM DDRIII 1600 Mhz / 1 To HDD sATA 5400 rpm) (remplacé depuis par un SSD Crucial 500 Go) actuellement sous Mac OS 13.7.8 (Ventura).
-- **2025 (06/03/2025)** : Un Apple Mac mini 2024 (Apple M4 - 4.4 Ghz / 16 Go RAM / 256 Go + ext. 512 Go HDD SSD actuellement sous Mac OS 26.7 (Tahoe). (Acheté le 06 Mars 2025 pour 699 euros à l'Apple Store des Champs-Élysées, Paris.)
+- **2022** : Un Apple iMac 27" 2013 (Intel Core i5 - 3.40 GHz / 16 Go RAM DDRIII 1600 Mhz / 1 To HDD sATA 5400 rpm) (remplacé depuis par un SSD Crucial 500 Go) actuellement sous Mac OS 13.7.8 (Ventura) pour Saint-Antonin (Bureau).
+- **2025 (06/03/2025)** : Un Apple Mac mini 2024 (Apple M4 - 4.4 Ghz / 16 Go RAM / 256 Go + ext. 512 Go HDD SSD actuellement sous Mac OS 26.7 (Tahoe). (Acheté le 06 Mars 2025 pour 699 euros à l'Apple Store des Champs-Élysées, Paris.). La machine principale de Mathieu à Paris.
 
 Mathieu estime avoir eu une bonne grosse trentaine de machines au total, avec beaucoup de mutations et de frontières floues entre son matériel personnel et celui de la WDA.
 
@@ -2153,6 +2156,12 @@ Mathieu estime avoir eu une bonne grosse trentaine de machines au total, avec be
 - **2023** : La Microsoft Xbox One + HDD USB 2.0 de 2 To, qui lui a été gracieusement offerte par un fan de l'association.
 - **2025** : La Microsoft Xbox Series X (Édition numérique 1 To blanche), achetée neuve le 17/03/2025 à la Fnac des Ternes pour 499,99 euros + Carte d'extension WD_BLACK C50 1 To.
 
+- **2026** : Manette sans fil Xbox sur mesure, commandée le 20/06/2026 sur Xbox Design Lab. Commande **XDL-54000080715**, nommée **Casio 1**. Livrée (FedEx 496633974403). C'est désormais la manette unique et principale de Mathieu, sur Mac, sur PC et sur Xbox.
+  - Corps : Zest Orange. Dos : Carbon Black. Coques de protection et gâchettes : Mineral Blue.
+  - Poignées caoutchoutées à l'arrière. Croix directionnelle : Carbon Black métallique. Joysticks : Carbon Black.
+  - ABXY : couleurs d'origine sur fond noir. Touches Affichage, Menu et Partager : noir sur blanc.
+  - Prix de la manette configurée : 89,97 €, options comprises. Réduction GAMEPASS15 : 13,50 €. Port offert. Payé : 76,47 €. Paiement ESW Online. Livrée au 44 rue de la Faisanderie.
+
 Actuellement, Mathieu utilise en parallèle la Nintendo Switch OLED et la Microsoft Xbox Series X.
 
 #### Mobiles & GSM
@@ -2170,6 +2179,8 @@ Actuellement, Mathieu utilise en parallèle la Nintendo Switch OLED et la Micros
 - **2022** : Un OnePlus 10 Pro qui est resté un de ses mobiles actuels, jusqu'a ce que OnePlus le paume en SAV en Septembre 2025.
 - **2025** : Un Nothing Phone 3 Black. Quelle belle bête cet appareil. Pour le coup, Mathieu est passé en eSIM, toujours chez Free mobile.
 - **2026** : OnePlus 13 Arctic Dawn envoyé le 13/02/2026 gratos par le SAV OnePlus en dédommagement de la perte du 10 Pro. OnePlus s'est emmelé les pinceaux (encore ...), et lui en a envoyé un second OnePlus 13 Arctic Dawn le lendemain (14/02/2026) qu'il à donné à AnSo.
+
+Actuellement, Mathieu utilise le OnePlus 13 pour la gestion du Domaine Saint-Antonin, et le Nothing Phone 3 comme mobile principal et personnel.
 
 #### Domotique : écosystème Google Home
 Mathieu est utilisateur de l'écosystème Google Home depuis ses débuts et ne l'a jamais quitté. Il a successivement acquis des Google Home classiques, des Google Home Mini, des Nest Hub (1re et 2e génération) et plusieurs enceintes Nest Mini. En parallèle, il déploie massivement des ampoules connectées — souvent de marques chinoises moins chères : Hello, Calex, Kozii, Meross, Nous Smart. Les lumières de la Faisanderie et du Domaine Saint-Antonin sont très souvent pilotées en mode connecté.
