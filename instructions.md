@@ -1855,7 +1855,7 @@ Activité créée en pratique dès **2008**, déclarée officiellement le **08/0
 Ce statut Artiste-Auteur est acquis **à vie** et n'implique aucune cotisation tant que les plafonds de revenus artistiques ne sont pas dépassés -- seuils que Mathieu n'a jamais atteints (tarif pratiqué à l'époque pour les amis : Environ 80 € TTC par soirée). Facturation autorisée **avec TVA** (montant TTC). Si les plafonds annuels étaient un jour dépassés, les droits AGESSA seraient réexaminés -- hypothèse purement théorique à ce stade.
 
 #### Activité événementielle (2008-2010)
-Principal débouché : photos événementielles Parisiennes, notamment les soirées "Metro Boulot Bateau" (MBB) du jeudi soir sur la péniche **Concorde Atlantique** (quai Anatole France, Paris 7e), organisées par Julien BORNSTEIN et Franck BOMPANI. Julien BORNSTEIN (ancien hotlineur PC à Club-Internet, fondateur de ParisBouge.com) avait présenté Mathieu à Franck, qui organisait aussi des ventes événementielles plusieurs fois par semaine sur Paris. Dernière facture : **juillet 2010**. Arrêt de l'activité rémunérée suite à une dispute avec Franck -- un milieu décrit par Mathieu comme peu recommandable (drogues, alcool). Quelques prestations ponctuelles pour la boutique Replay (2012-2013) sans prétention commerciale.
+Principal débouché : Photos événementielles Parisiennes, notamment les soirées "Metro Boulot Bateau" (MBB) du jeudi soir sur la péniche **Concorde Atlantique** (quai Anatole France, Paris 7e), organisées par Julien BORNSTEIN et Franck BOMPANI. Julien BORNSTEIN (ancien hotlineur PC à Club-Internet, fondateur de ParisBouge.com) avait présenté Mathieu à Franck, qui organisait aussi des ventes événementielles plusieurs fois par semaine sur Paris. Dernière facture : **juillet 2010**. Arrêt de l'activité rémunérée suite à une dispute avec Franck, un milieu décrit par Mathieu comme peu recommandable (drogues, alcool). Quelques prestations ponctuelles pour la boutique Replay (2012-2013) sans prétention commerciale.
 
 #### Oldelaf / Olivier DELAFOSSE
 En 2009, Mathieu a réalisé une prestation photo **bénévole** pour **Oldelaf** après avoir découvert leur concept via le clip YouTube **"Le Café"**. Il a noué le contact avec **Olivier DELAFOSSE**, qui l'a ensuite redirigé vers son impresario. Invitation acceptée : Mathieu a couvert le spectacle d'Oldelaf à l'**Européen** (75017), ce qui a renforcé son lien avec le groupe et le monde de la variété humoristique.
@@ -1864,7 +1864,7 @@ L’expérience Oldelaf a été marquée par un cadeau symbolique : une affiche 
 
 Le 10/12/2010 à 20h00, Mathieu et AnSo ont également assisté au concert d'Oldelaf à l'**Alhambra** (Paris 10), deux invitations initialement facturées 24,20 € la place. La soirée était le cadeau d'anniversaire public d'Oldelaf et l'invitation venait de **"Monsieur D"** de l'époque, avec qui Mathieu est resté ami sur Facebook. Il est devenu écrivain.
 
-#### Fanny CALVEZ et ses formations — prestations PhotoMat
+#### Fanny CALVEZ et ses formations — Prestations PhotoMat
 Fanny CALVEZ, amie et chanteuse, a été une figure importante du parcours PhotoMat de Mathieu. Ses formations ont fait l'objet de prestations photographiques bénévoles, plus exactement des prestations artistiques bien réelles, confidentielles et professionnelles à la fois.
 
 - **2012 (07/07)** : Prestation photo bénévole — **Ambre 9** à la **Guinness Tavern** (Les Halles, Paris). Mathieu a les photos.
@@ -1904,11 +1904,13 @@ Pour son anniversaire du **03/09/2011**, toute la troupe lui dédicace le **Blu-
 Sessions photographées confirmées : **08/07/2011**, **13/08/2011**, **21/04/2012**, **05/05/2012**, **12/05/2012**, prestation privée hors Galande **21/05/2012**, **26/05/2012**, **16/06/2012**, dernière session : **14/07/2012**. Activité estimée : mi-2011 à fin 2012.
 
 #### Matériel photographique principal
-**Canon EOS 450D (Rebel XSi)** : premier reflex numérique pro utilisé pour PhotoMat, adoré. A rendu l'âme en pleine prestation photo pour le **Groupe Ambre 9** (de Fanny) -- clapet bloqué à environ 250 000 déclenchements. Pièces détachées revendues, boitier conservé en souvenir dans le bureau de Mathieu au Domaine Saint-Antonin.
+**Canon EOS 450D (Rebel XSi)** : Premier reflex numérique pro utilisé pour PhotoMat, adoré. A rendu l'âme en pleine prestation photo pour le **Groupe Ambre 9** (de Fanny) / Clapet bloqué à environ 250.000 déclenchements. Pièces détachées revendues, boitier conservé en souvenir dans le bureau de Mathieu au Domaine Saint-Antonin.
 
-**Canon EOS 7D** : acheté neuf à sa sortie à la **FNAC des Ternes** (Paris 17e), avec Anne-Sophie LESAGE-MÜNCH -- qui observait, à juste titre, que la dépense n'était pas strictement nécessaire. Toujours en possession de Mathieu en 2026, en état de marche. **Actuellement rangé avec tout le matériel photo dans le bureau de Mathieu au Domaine Saint-Antonin.**
+**Canon EOS 7D** : Acheté neuf à sa sortie à la **FNAC des Ternes** (Paris 17e), avec Anne-Sophie LESAGE-MÜNCH, qui observait, à juste titre, que la dépense n'était pas strictement nécessaire. Toujours en possession de Mathieu en 2026, en état de marche. **Actuellement rangé avec tout le matériel photo dans le bureau de Mathieu au Domaine Saint-Antonin.**
 
-**Objectifs**** : préférence absolue pour les **focales fixes** -- les zooms ne l'intéressent pas. Objectif de prédilection : le **Canon EF 50mm f/1.8** (le fameux "cinquante fixe"). Par plaisir artistique, Mathieu monte aussi des **optiques Canon FD** (monture vintage pré-autofocus) sur ses boitiers EOS via des **bagues d'adaptation chinoises**, avec mise au point manuelle intégrale -- en totale cohérence avec sa sensibilité d'archiviste.
+**Objectifs**** : Préférence absolue pour les **focales fixes**, les zooms ne l'intéressent pas. Objectif de prédilection : le **Canon EF 50mm f/1.8** (le fameux "cinquante fixe"). Par plaisir artistique, Mathieu monte aussi des **optiques Canon FD** (monture vintage pré-autofocus) sur ses boitiers EOS via des **bagues d'adaptation chinoises**, avec mise au point manuelle intégrale, en totale cohérence avec sa sensibilité d'archiviste.
+
+**Matériel immersif et aérien (360° et drone)** : Mathieu conserve et utilise plusieurs équipements dédiés à la photographie immersive et aérienne, notamment des caméras 360 degrés (**LG Cam**, **Ricoh Theta**, **GoPro MAX** et **GoPro MAX 2**) ainsi qu'un drone **DJI Mavic Air 2**, utilisés entre autres pour ses contributions bénévoles sur Google Maps (**Google Local Guide**).
 
 ### Gestion Foncière
 Domaine Saint-Antonin : Commodats, association TOUN. Philosophie non prédatrice, écologique.
