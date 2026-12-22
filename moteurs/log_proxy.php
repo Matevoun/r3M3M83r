@@ -37,14 +37,33 @@ header('X-Content-Type-Options: nosniff');
 header('X-Robots-Tag: noindex, nofollow');
 
 // Vider le journal (POST uniquement)
+$dir = dirname($file);
+if (!is_dir($dir)) {
+    @mkdir($dir, 0755, true);
+}
+
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['action'] ?? '') === 'clear') {
-    if (is_file($file) && is_writable($file) && file_put_contents($file, '') !== false) {
-        header('Location: ?name=' . urlencode($name));
+    header('Content-Type: text/plain; charset=UTF-8');
+    if (!is_dir($dir) || !is_writable($dir)) {
+        http_response_code(403);
+        echo "Dossier non inscriptible : {$dir}";
         exit;
     }
-    http_response_code(403);
-    header('Content-Type: text/plain; charset=UTF-8');
-    echo 'Impossible de vider le fichier (permissions)';
+    if (!is_file($file)) {
+        if (@touch($file) === false) {
+            http_response_code(403);
+            echo "Fichier absent, creation refusee : {$file}";
+            exit;
+        }
+        @chmod($file, 0644);
+    }
+    $perms = substr(sprintf('%o', fileperms($file)), -4);
+    if (!is_writable($file) || file_put_contents($file, '') === false) {
+        http_response_code(403);
+        echo "Pas le droit d'ecrire {$file} (mode {$perms}). Proprietaire different de PHP, souvent Node. Gestionnaire de fichiers : mode 644, proprietaire du compte.";
+        exit;
+    }
+    header('Location: ?name=' . urlencode($name));
     exit;
 }
 
@@ -91,6 +110,8 @@ $filterEnc = htmlspecialchars($filter, ENT_QUOTES, 'UTF-8');
 $mtime    = is_file($file) ? @filemtime($file) : false;
 $mtimeStr = $mtime ? date('d/m/Y H:i:s', $mtime) : 'jamais';
 $sizeKo   = is_file($file) ? round(filesize($file) / 1024, 1) : 0;
+$perms    = is_file($file) ? substr(sprintf('%o', fileperms($file)), -4) : 'absent';
+$writable = is_file($file) && is_writable($file) ? 'oui' : 'non';
 
 header('Content-Type: text/html; charset=UTF-8');
 ?>
@@ -127,7 +148,7 @@ button.btn-danger:hover{background:#991b1b}
 <div class="bar">
   <div>
     <h1><?php echo $title; ?></h1>
-    <div class="meta">Modifie : <?php echo $mtimeStr; ?> — <?php echo $sizeKo; ?> Ko — <?php echo $total; ?> lignes<?php if ($filter !== ''): ?>, <?php echo $matched; ?> apres filtre<?php endif; ?>, <?php echo count($shown); ?> affichees — plus recent en haut</div>
+    <div class="meta">Modifie : <?php echo $mtimeStr; ?> — <?php echo $sizeKo; ?> Ko — mode <?php echo $perms; ?> — inscriptible : <?php echo $writable; ?> — <?php echo $total; ?> lignes<?php if ($filter !== ''): ?>, <?php echo $matched; ?> apres filtre<?php endif; ?>, <?php echo count($shown); ?> affichees — plus recent en haut</div>
   </div>
   <div class="bar-actions">
     <form class="filter" method="get">

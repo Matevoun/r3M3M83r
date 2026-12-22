@@ -657,11 +657,13 @@ if ($section === 'list') {
                 }
                 $match_count = preg_match_all('/' . accent_insensitive_pattern($q) . '/iu', $intro, $m) ?: 0;
                 $results[] = [
-                    'titre'   => '## Avant-propos',
-                    'excerpt' => $excerpt_str,
-                    'url'     => $base . 'data.php?s=all',
-                    'q'       => $q,
-                    'count'   => $match_count,
+                    'titre'           => '## Avant-propos',
+                    'excerpt'         => $excerpt_str,
+                    'url'             => $base . 'data.php?s=all',
+                    'q'               => $q,
+                    'count'           => $match_count,
+                    'truncated_start' => false,
+                    'truncated_end'   => false,
                 ];
             }
 
@@ -680,12 +682,12 @@ if ($section === 'list') {
                     $excerpt_raw = trim($r['excerpt']);
                     // Version pour copier (texte brut avec ellipses simples)
                     $copy_text = $excerpt_raw;
-                    if ($r['truncated_start']) $copy_text = '[…] ' . $copy_text;
-                    if ($r['truncated_end'])   $copy_text = $copy_text . ' […]';
+                    if (!empty($r['truncated_start'])) $copy_text = '[…] ' . $copy_text;
+                    if (!empty($r['truncated_end']))   $copy_text = $copy_text . ' […]';
                     // Version pour affichage (HTML échappé + balises d'ellipses stylées)
                     $exc_raw = htmlspecialchars($excerpt_raw, ENT_QUOTES, 'UTF-8');
-                    if ($r['truncated_start']) $exc_raw = '<span class="ellipsis">[…]</span> ' . $exc_raw;
-                    if ($r['truncated_end'])   $exc_raw = $exc_raw . ' <span class="ellipsis">[…]</span>';
+                    if (!empty($r['truncated_start'])) $exc_raw = '<span class="ellipsis">[…]</span> ' . $exc_raw;
+                    if (!empty($r['truncated_end']))   $exc_raw = $exc_raw . ' <span class="ellipsis">[…]</span>';
                     $exc     = preg_replace('/(' . accent_insensitive_pattern($q) . ')/iu', '<mark>$1</mark>', $exc_raw);
                     $copy_h  = htmlspecialchars($copy_text, ENT_QUOTES, 'UTF-8');
                     echo "<div class=\"result\"><h3><a href=\"{$url_rh}\" title=\"Cliquer pour afficher la section complète avec surlignage\">➤ {$titre_h}</a></h3>"
